@@ -1,0 +1,695 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Blaze · Manual de marca</title>
+<meta name="description" content="Manual de marca de Blaze: logo, color, tipografía, el ángulo de 45°, el corte y el tratamiento de foto.">
+<meta name="robots" content="noindex">
+<link rel="icon" type="image/svg+xml" href="assets/logos/BLZ-Logo-White-v1a.svg">
+
+<!-- ================================================================
+     MANUAL DE MARCA · Blaze (marca propia de WePlay) · v1 (2026-12-09)
+     Estructura copiada a mano del brand kit de CAi Electrónica
+     (evo.cl/clientes/cai/brand-kit/), en polaridad oscura.
+     Contenido trazable a la base de marca aprobada por Felipe
+     (Dispatch/202612-Blaze/02_Work/review/BLZ-BrandDirection-v1e.html),
+     a campaign.md y al CLAUDE.md del workstation WePlay.
+     Los comentarios PROPUESTA marcan texto redactado por EVO que no
+     sale de Felipe, de WePlay ni de la base v1e.
+     Eslogan "Al rojo vivo": no aprobado, no va en este manual.
+     ================================================================ -->
+
+<link rel="stylesheet" href="assets/fonts/fonts.css">
+<script src="https://unpkg.com/@phosphor-icons/web"></script>
+
+<style>
+:root{
+  --negro:#0B0B0D; --negro-2:#141417; --grafito:#26272B; --acero:#8C8F96; --blanco:#F4F4F2; --rojo:#D7191F;
+  --tx:#F4F4F2; --tx2:#B7B9BE; --tx3:#8C8F96; --linea:rgba(244,244,242,.12); --blanco-06:rgba(244,244,242,.06);
+  --font-heading:'Montserrat',system-ui,sans-serif; --font-body:'Montserrat',system-ui,sans-serif; --font-mono:'IBM Plex Mono',ui-monospace,monospace;
+  --sidebar-w:220px; --r-sm:2px; --r-md:4px; --r-lg:8px;
+}
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:var(--font-body);font-weight:500;background:var(--negro);color:var(--tx);-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+strong{font-weight:700;color:var(--blanco)}
+
+/* LAYOUT */
+.layout{display:flex;min-height:100vh}
+.sidebar{width:var(--sidebar-w);flex-shrink:0;background:var(--negro-2);position:fixed;top:0;left:0;bottom:0;overflow-y:auto;z-index:50;display:flex;flex-direction:column;border-right:1px solid var(--linea)}
+.sidebar-brand{padding:28px 20px 24px;border-bottom:1px solid var(--linea)}
+.sidebar-logo{width:132px;height:auto;margin-bottom:14px}
+.sidebar-tagline{font-size:.65rem;color:var(--tx3);font-weight:700;letter-spacing:.14em;text-transform:uppercase;line-height:1.4}
+.sidebar-nav{padding:16px 0;flex:1}
+.nav-section-label{font-size:.62rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--tx3);padding:14px 20px 6px}
+.nav-link{display:flex;align-items:center;gap:10px;padding:9px 20px;font-size:.82rem;color:var(--tx2);transition:color .15s,background .15s;border-left:3px solid transparent}
+.nav-link i{font-size:1rem;flex-shrink:0}
+.nav-link:hover{color:var(--blanco);background:var(--blanco-06)}
+.nav-link.active{color:var(--blanco);border-left-color:var(--rojo);background:var(--blanco-06);font-weight:700}
+.sidebar-footer{padding:16px 20px;border-top:1px solid var(--linea);font-size:.7rem;color:var(--tx3);line-height:1.7}
+.content{margin-left:var(--sidebar-w);flex:1;min-width:0}
+.mobile-nav{display:none;background:var(--negro-2);border-bottom:3px solid var(--rojo);position:sticky;top:0;z-index:50}
+.mobile-nav-inner{display:flex;align-items:center;justify-content:space-between;padding:0 20px;height:56px}
+.mobile-nav-logo{height:20px;width:auto}
+.mobile-menu-btn{background:none;border:none;cursor:pointer;color:var(--blanco);font-size:1.5rem;padding:4px}
+.mobile-menu{display:none;flex-direction:column;padding:8px 0 16px;border-bottom:1px solid var(--linea)}
+.mobile-menu.open{display:flex}
+.mobile-menu .nav-link{padding:10px 24px}
+@media (max-width:900px){.sidebar{display:none}.content{margin-left:0}.mobile-nav{display:block}}
+
+/* SECCIONES */
+.section{padding:64px 48px;border-bottom:1px solid var(--linea);background:var(--negro)}
+.section:nth-of-type(even){background:var(--negro-2)}
+@media (max-width:768px){.section{padding:48px 20px}}
+.section-header{margin-bottom:40px}
+.section-number{font-family:var(--font-mono);font-size:.72rem;font-weight:500;letter-spacing:.08em;text-transform:uppercase;color:var(--tx2);margin-bottom:12px;display:flex;align-items:center;gap:10px}
+/* El marcador de tres barras: el gesto de la marca */
+.section-number::before{content:'';display:block;width:16px;height:11px;background:repeating-linear-gradient(90deg,var(--rojo) 0 3px,transparent 3px 6px);transform:skewX(-45deg);margin-left:4px}
+.section-title{font-family:var(--font-heading);font-size:1.875rem;font-weight:900;text-transform:uppercase;letter-spacing:.01em;line-height:1.15;color:var(--blanco);margin-bottom:12px}
+.section-desc{font-size:1rem;color:var(--tx2);line-height:1.65;max-width:660px}
+.group-title{font-family:var(--font-heading);font-size:.78rem;font-weight:900;text-transform:uppercase;letter-spacing:.1em;color:var(--blanco);margin:44px 0 16px;padding-top:28px;border-top:1px solid var(--linea)}
+.note{font-size:.82rem;color:var(--tx3);margin-top:12px;line-height:1.55}
+
+/* HERO */
+.hero-section{position:relative;overflow:hidden;background:var(--negro);border-bottom:6px solid var(--rojo);min-height:520px;display:flex;align-items:center}
+.hero-section .hero-bg{position:absolute;inset:0;background:url(assets/img/keyart.webp) center right/cover no-repeat}
+.hero-section .hero-bg::after{content:'';position:absolute;inset:0;background:linear-gradient(90deg,rgba(11,11,13,.96) 0%,rgba(11,11,13,.85) 38%,rgba(11,11,13,.15) 75%,rgba(11,11,13,0) 100%)}
+.hero-text{position:relative;max-width:600px;padding:56px 48px}
+@media (max-width:768px){.hero-text{padding:40px 20px}.hero-section .hero-bg::after{background:rgba(11,11,13,.82)}}
+.hero-eyebrow{font-family:var(--font-mono);font-size:.75rem;letter-spacing:.08em;text-transform:uppercase;color:var(--tx2);margin-bottom:22px}
+.hero-logo{width:min(340px,80%);height:auto;margin-bottom:22px}
+.hero-section p{font-size:1rem;color:var(--tx2);max-width:500px;line-height:1.65}
+.hero-meta{display:flex;gap:28px;flex-wrap:wrap;margin-top:28px;padding-top:24px;border-top:1px solid var(--linea)}
+.hero-meta-label{font-size:.62rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--tx3);margin-bottom:3px}
+.hero-meta-value{font-size:.875rem;color:var(--tx)}
+.parties{display:flex;gap:28px;flex-wrap:wrap;margin-top:24px}
+.parties small{display:block;font-size:.62rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--tx3);margin-bottom:4px}
+.parties b{display:flex;align-items:center;gap:8px;font-size:.9rem;font-weight:700}
+.parties b img{height:16px;width:auto}
+.parties span{display:block;font-size:.75rem;color:var(--tx3);margin-top:2px}
+
+/* TARJETAS */
+.card-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:12px;margin-bottom:32px}
+.font-card{background:var(--grafito);border-radius:var(--r-md);padding:24px 28px;margin-bottom:12px;border-left:4px solid var(--rojo)}
+.card-grid .font-card{margin-bottom:0}
+.font-card-name{font-family:var(--font-heading);font-size:1.1rem;font-weight:900;text-transform:uppercase;margin-bottom:8px;color:var(--blanco)}
+.font-card-role{font-family:var(--font-mono);font-size:.72rem;text-transform:uppercase;letter-spacing:.06em;color:var(--tx3);margin-bottom:14px}
+.font-card-sample{font-size:.95rem;color:var(--tx2);line-height:1.6}
+.font-weights{display:flex;gap:8px;flex-wrap:wrap;margin-top:16px}
+.font-weight-chip{font-size:.8rem;padding:6px 12px;border-radius:var(--r-sm);background:var(--negro);color:var(--tx2)}
+
+/* REGLAS */
+.rules{background:var(--grafito);border-radius:var(--r-md);padding:24px 28px;margin-top:32px}
+.rules-title{display:flex;align-items:center;gap:8px;font-size:.75rem;font-weight:900;text-transform:uppercase;letter-spacing:.1em;color:var(--blanco);margin-bottom:14px}
+.rules ul{list-style:none;display:flex;flex-direction:column;gap:10px}
+.rules li{display:flex;gap:10px;align-items:flex-start;font-size:.9rem;line-height:1.55;color:var(--tx2)}
+.rules li i{color:var(--blanco);margin-top:3px;flex-shrink:0}
+.rules li i.no{color:var(--rojo)}
+
+/* COLOR */
+.color-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(180px,1fr));gap:12px}
+.swatch{border-radius:var(--r-md);overflow:hidden;cursor:pointer;background:var(--grafito);border:1px solid var(--linea)}
+.swatch-color{height:120px;position:relative;display:flex;align-items:flex-end;padding:12px}
+.swatch-color .on{font-family:var(--font-heading);font-weight:900;font-size:1.4rem}
+.swatch-copy-hint{position:absolute;top:10px;right:10px;font-size:.68rem;padding:4px 8px;border-radius:var(--r-sm);background:rgba(0,0,0,.45);color:#fff;opacity:0;transition:opacity .15s;display:flex;gap:4px;align-items:center}
+.swatch-copy-hint.dark{background:rgba(255,255,255,.6);color:#0B0B0D}
+.swatch:hover .swatch-copy-hint{opacity:1}
+.swatch-info{padding:14px 16px}
+.swatch-name{font-weight:900;text-transform:uppercase;font-size:.85rem;margin-bottom:4px}
+.swatch-hex{font-family:var(--font-mono);font-size:.85rem;color:var(--blanco)}
+.swatch-rgb{font-family:var(--font-mono);font-size:.72rem;color:var(--tx3);margin-bottom:8px}
+.swatch-use{font-size:.8rem;color:var(--tx2);line-height:1.5}
+.swatch-contrast{font-family:var(--font-mono);font-size:.7rem;color:var(--tx3);margin-top:8px}
+.proportion{display:flex;height:40px;border-radius:var(--r-md);overflow:hidden;border:1px solid var(--linea)}
+.proportion i{display:block;height:100%}
+.copied-toast{position:fixed;bottom:24px;left:50%;transform:translateX(-50%) translateY(20px);background:var(--blanco);color:var(--negro);padding:10px 18px;border-radius:var(--r-md);font-size:.85rem;font-weight:700;opacity:0;transition:all .2s;z-index:100;pointer-events:none}
+.copied-toast.show{opacity:1;transform:translateX(-50%) translateY(0)}
+.strip{display:grid;grid-template-columns:repeat(6,1fr);gap:8px;align-items:end}
+.strip figure{margin:0}
+.strip img{border-radius:var(--r-sm);width:100%;height:130px;object-fit:contain;background:var(--grafito);padding:6px}
+figcaption,.cap{font-family:var(--font-mono);font-size:.7rem;color:var(--tx3);margin-top:6px;line-height:1.4}
+@media (max-width:768px){.strip{grid-template-columns:repeat(3,1fr)}}
+
+/* TIPOGRAFÍA */
+.type-sample{font-family:var(--font-heading);font-size:1.5rem;font-weight:900;color:var(--blanco);line-height:1.35;text-transform:uppercase}
+.mono-sample{font-family:var(--font-mono);font-size:1.05rem;color:var(--tx);line-height:1.6}
+.scale{display:flex;flex-direction:column;gap:18px;background:var(--grafito);border-radius:var(--r-md);padding:28px}
+.scale-row{display:grid;grid-template-columns:150px 1fr;gap:20px;align-items:baseline}
+.scale-row span{font-family:var(--font-mono);font-size:.72rem;color:var(--tx3)}
+@media (max-width:768px){.scale-row{grid-template-columns:1fr;gap:4px}}
+.marker{display:inline-flex;align-items:center;gap:10px}
+.marker::before{content:'';display:inline-block;width:16px;height:.8em;background:repeating-linear-gradient(90deg,var(--rojo) 0 3px,transparent 3px 6px);transform:skewX(-45deg)}
+
+/* LOGO */
+.logo-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:12px}
+.logo-card{border-radius:var(--r-md);overflow:hidden;border:1px solid var(--linea);background:var(--grafito)}
+.logo-canvas{height:180px;display:flex;align-items:center;justify-content:center;padding:32px;background:var(--negro)}
+.logo-canvas.red{background:var(--rojo)}
+.logo-canvas.light{background:var(--blanco)}
+.logo-canvas img{max-width:80%;max-height:70px}
+.logo-card-info{padding:16px 18px}
+.logo-card-name{font-weight:900;text-transform:uppercase;font-size:.85rem;margin-bottom:6px}
+.logo-card-use{font-size:.82rem;color:var(--tx2);line-height:1.5}
+.logo-card-formats{display:flex;gap:8px;margin-top:12px}
+.format-badge{display:inline-flex;align-items:center;gap:5px;font-family:var(--font-mono);font-size:.72rem;padding:5px 10px;border-radius:var(--r-sm);border:1px solid var(--linea);color:var(--tx)}
+.format-badge:hover{border-color:var(--blanco)}
+.clear{display:flex;align-items:center;justify-content:center;background:var(--negro);border-radius:var(--r-md);padding:40px;border:1px solid var(--linea)}
+.clear-box{position:relative;padding:58px;outline:1px dashed var(--acero)}
+.clear-box img{width:300px;height:auto;outline:1px solid rgba(215,25,31,.6)}
+.clear-box em{position:absolute;font-family:var(--font-mono);font-style:normal;font-size:.68rem;color:var(--tx3)}
+.sizes{display:flex;gap:40px;align-items:flex-end;flex-wrap:wrap;background:var(--negro);border-radius:var(--r-md);padding:32px;border:1px solid var(--linea)}
+.size-item{display:flex;flex-direction:column;gap:10px}
+.size-item span{font-family:var(--font-mono);font-size:.7rem;color:var(--tx3)}
+.dont-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:12px}
+.dont{border-radius:var(--r-md);overflow:hidden;border:1px solid var(--linea)}
+.dont .c{height:120px;display:flex;align-items:center;justify-content:center;background:var(--negro);position:relative;overflow:hidden}
+.dont .c img{width:150px;height:auto}
+.dont .t{padding:10px 14px;font-size:.8rem;color:var(--tx2);display:flex;gap:8px;align-items:center;background:var(--grafito)}
+.dont .t i{color:var(--rojo)}
+.lockup{display:flex;flex-direction:column;align-items:center;gap:10px;background:var(--negro);border:1px solid var(--linea);border-radius:var(--r-md);padding:48px 24px}
+.lockup .name{font-family:var(--font-heading);font-weight:900;font-size:3rem;line-height:1;text-transform:uppercase}
+.lockup .by{display:flex;align-items:center;gap:12px;font-family:var(--font-mono);font-size:1rem;color:var(--tx2)}
+.lockup .by img{height:26px;width:auto}
+.apps{display:grid;grid-template-columns:1fr .72fr 2fr;gap:12px;align-items:end}
+.apps figure{margin:0}
+.apps img{border-radius:var(--r-sm);width:100%}
+@media (max-width:900px){.apps{grid-template-columns:1fr 1fr}.apps figure:last-child{grid-column:1/-1}}
+
+/* ÁNGULO Y CORTE */
+.demo-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:12px}
+.demo{border-radius:var(--r-md);overflow:hidden;border:1px solid var(--linea);background:var(--grafito)}
+.demo .c{height:180px;position:relative;overflow:hidden;background:var(--negro)}
+.demo .t{padding:14px 16px}
+.demo .t b{display:block;font-weight:900;text-transform:uppercase;font-size:.82rem;margin-bottom:4px}
+.demo .t span{font-size:.8rem;color:var(--tx2);line-height:1.5}
+.angle::before{content:'';position:absolute;left:30%;bottom:20%;width:150%;height:2px;background:var(--rojo);transform-origin:0 50%;transform:rotate(-45deg)}
+.angle::after{content:'';position:absolute;left:30%;bottom:20%;width:60%;height:1px;background:var(--acero)}
+.angle em{position:absolute;left:calc(30% + 34px);bottom:calc(20% + 8px);font-family:var(--font-mono);font-style:normal;font-size:.8rem;color:var(--tx2)}
+.cutdemo::before{content:'';position:absolute;left:-20%;top:50%;width:140%;height:2px;background:var(--rojo);transform:rotate(-45deg)}
+.cutdemo span{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;font-family:var(--font-heading);font-weight:900;font-size:1.6rem;text-transform:uppercase;z-index:1}
+.cutdemo span b{background:var(--negro);padding:4px 14px;color:var(--blanco)}
+.band{position:absolute;left:0;top:0;width:260px;height:180px;background:linear-gradient(135deg,var(--rojo) 0 42%,var(--negro) 42% 45%,var(--rojo) 45% 49%,var(--negro) 49% 52%,var(--rojo) 52% 59%,transparent 59%)}
+.markdemo{display:flex;align-items:center;justify-content:center;height:100%;font-family:var(--font-mono);font-size:.95rem;color:var(--tx)}
+.detail-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:10px}
+.detail-grid figure{margin:0}
+.detail-grid img{border-radius:var(--r-sm)}
+@media (max-width:900px){.detail-grid{grid-template-columns:repeat(2,1fr)}}
+.carousel-row{display:grid;grid-template-columns:repeat(3,1fr);gap:0;max-width:640px}
+.carousel-row img:first-child{border-radius:var(--r-sm) 0 0 var(--r-sm)}
+.carousel-row img:last-child{border-radius:0 var(--r-sm) var(--r-sm) 0}
+
+/* FOTO */
+.ba{display:grid;grid-template-columns:1fr 1fr;gap:12px;max-width:760px}
+.ba figure{margin:0}
+.ba img{border-radius:var(--r-sm);width:100%;aspect-ratio:4/5;object-fit:cover}
+.ba .tag{display:inline-block;font-family:var(--font-mono);font-size:.7rem;text-transform:uppercase;padding:3px 8px;border-radius:var(--r-sm);background:var(--grafito);color:var(--tx2);margin-bottom:8px}
+.ba .tag.on{background:var(--rojo);color:#fff}
+.where{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:12px}
+
+/* DESCARGAS */
+.download-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:12px}
+.download-card{background:var(--grafito);border-radius:var(--r-md);padding:24px;display:flex;flex-direction:column;gap:10px;border:1px solid var(--linea)}
+.download-card.featured{border-color:var(--rojo)}
+.download-icon{font-size:1.6rem;color:var(--blanco)}
+.download-title{font-weight:900;text-transform:uppercase;font-size:.95rem}
+.download-desc{font-size:.85rem;color:var(--tx2);line-height:1.55;flex:1}
+.download-contents{display:flex;gap:6px;flex-wrap:wrap}
+.download-tag{font-family:var(--font-mono);font-size:.68rem;padding:3px 8px;border-radius:var(--r-sm);background:var(--negro);color:var(--tx3)}
+.btn-download{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:11px 16px;border-radius:var(--r-sm);font-weight:700;font-size:.85rem;border:1px solid var(--blanco);color:var(--blanco);margin-top:6px}
+.btn-download.accent{background:var(--rojo);border-color:var(--rojo);color:#fff}
+
+/* FIRMA EVO */
+.evo-foot{padding:32px 48px;display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap;font-size:.78rem;color:var(--tx3);background:var(--negro)}
+.evo-foot .evo{display:flex;align-items:center;gap:10px;font-weight:900;text-transform:uppercase;letter-spacing:.06em;color:var(--blanco);font-size:.75rem}
+.evo-foot .evo img{height:16px;width:auto}
+@media (max-width:768px){.evo-foot{padding:28px 20px}}
+</style>
+</head>
+<body>
+
+<div class="copied-toast" id="toast">HEX copiado</div>
+
+<!-- MOBILE NAV -->
+<div class="mobile-nav">
+  <div class="mobile-nav-inner">
+    <a href="#identidad"><img class="mobile-nav-logo" src="assets/logos/BLZ-Logo-White-v1a.svg" alt="Blaze"></a>
+    <button class="mobile-menu-btn" onclick="toggleMenu()" aria-label="Menú"><i class="ph-bold ph-list" id="menu-icon"></i></button>
+  </div>
+  <div class="mobile-menu" id="mobile-menu">
+    <a class="nav-link" href="#identidad" onclick="closeMenu()"><i class="ph ph-info"></i>Visión general</a>
+    <a class="nav-link" href="#colores" onclick="closeMenu()"><i class="ph ph-palette"></i>Colores</a>
+    <a class="nav-link" href="#tipografia" onclick="closeMenu()"><i class="ph ph-text-aa"></i>Tipografía</a>
+    <a class="nav-link" href="#logo" onclick="closeMenu()"><i class="ph ph-seal"></i>Logo</a>
+    <a class="nav-link" href="#corte" onclick="closeMenu()"><i class="ph ph-line-segment"></i>Ángulo y corte</a>
+    <a class="nav-link" href="#foto" onclick="closeMenu()"><i class="ph ph-camera"></i>Foto</a>
+    <a class="nav-link" href="#descargas" onclick="closeMenu()"><i class="ph ph-download-simple"></i>Descargas</a>
+  </div>
+</div>
+
+<div class="layout">
+
+  <!-- SIDEBAR -->
+  <aside class="sidebar">
+    <div class="sidebar-brand">
+      <a href="#identidad"><img class="sidebar-logo" src="assets/logos/BLZ-Logo-White-v1a.svg" alt="Blaze"></a>
+      <div class="sidebar-tagline">Manual de marca · v1</div>
+    </div>
+    <nav class="sidebar-nav">
+      <div class="nav-section-label">Identidad</div>
+      <a class="nav-link active" href="#identidad"><i class="ph ph-info"></i>Visión general</a>
+      <a class="nav-link" href="#colores"><i class="ph ph-palette"></i>Colores</a>
+      <a class="nav-link" href="#tipografia"><i class="ph ph-text-aa"></i>Tipografía</a>
+      <div class="nav-section-label">Elementos</div>
+      <a class="nav-link" href="#logo"><i class="ph ph-seal"></i>Logo</a>
+      <a class="nav-link" href="#corte"><i class="ph ph-line-segment"></i>Ángulo y corte</a>
+      <a class="nav-link" href="#foto"><i class="ph ph-camera"></i>Foto</a>
+      <div class="nav-section-label">Recursos</div>
+      <a class="nav-link" href="#descargas"><i class="ph ph-download-simple"></i>Descargas</a>
+    </nav>
+    <div class="sidebar-footer">
+      <div>Blaze · marca de WePlay</div>
+      <div>v1 · Diciembre 2026</div>
+    </div>
+  </aside>
+
+  <main class="content">
+
+    <!-- HERO -->
+    <div class="hero-section" id="identidad">
+      <div class="hero-bg" role="img" aria-label="Novakey de Blaze en clave baja, con el corte rojo a 45°"></div>
+      <div class="hero-text">
+        <div class="hero-eyebrow">Manual de marca · v1</div>
+        <img class="hero-logo" src="assets/logos/BLZ-Logo-White-v1a.svg" alt="Blaze">
+        <!-- PROPUESTA -->
+        <p>Guía de uso de la marca Blaze: logo, color, tipografía, el ángulo de 45°, el corte y el tratamiento de foto.</p>
+        <div class="hero-meta">
+          <div><div class="hero-meta-label">Versión</div><div class="hero-meta-value">v1 · Diciembre 2026</div></div>
+          <div><div class="hero-meta-label">Marca</div><div class="hero-meta-value">Periféricos gamer, marca propia de WePlay</div></div>
+          <div><div class="hero-meta-label">Línea</div><div class="hero-meta-value">7 productos</div></div>
+        </div>
+        <div class="parties">
+          <div><small>Para</small><b><img src="assets/img/weplay-logo-white.webp" alt="WePlay"></b><span>weplay.cl</span></div>
+          <div><small>Preparado por</small><b><img src="assets/img/EVO-logo.svg" alt="EVO">EVO Communication Lab</b><span>EVO SpA · info@evo.cl · evo.cl</span></div>
+        </div>
+      </div>
+    </div>
+
+
+    <!-- 01 VISIÓN GENERAL -->
+    <section class="section">
+      <div class="section-header">
+        <div class="section-number">01 · Identidad</div>
+        <h2 class="section-title">Visión general</h2>
+        <!-- PROPUESTA -->
+        <p class="section-desc">Qué es Blaze y cuál es la idea detrás de la marca.</p>
+      </div>
+
+      <div class="card-grid">
+        <div class="font-card">
+          <div class="font-card-name">Qué es</div>
+          <!-- Trazable: campaign.md (marca propia de WePlay, periféricos gamer, 7 productos). Redacción PROPUESTA. -->
+          <div class="font-card-sample">La marca propia de periféricos gamer de WePlay: teclados, mouse y audífonos. Hoy son 7 productos: Black Mamba, Ember, Zero Lag, Shadowcore, Novakey, Specter-X y Driftcore.</div>
+        </div>
+        <div class="font-card">
+          <div class="font-card-name">La idea</div>
+          <!-- Trazable: BrandDirection v1e, "La dirección en una línea". -->
+          <div class="font-card-sample">Negro, un solo rojo y el corte. Blaze toma el lenguaje que ya está en las cajas de 61 teclas, en la Driftcore y en el mouse: fondo negro, el rojo como único acento y barras inclinadas. Todo lo demás se calla para que el producto, visto de cerca, sea lo que brilla.</div>
+        </div>
+        <div class="font-card">
+          <div class="font-card-name">El nivel</div>
+          <!-- Trazable: campaign.md, decisiones de Felipe 2026-12-07, y v1e. -->
+          <div class="font-card-sample">La referencia de nivel son Razer y Logitech G: negro dominante, un acento y el hardware como protagonista.</div>
+        </div>
+      </div>
+
+      <div class="rules" style="margin-top:0">
+        <div class="rules-title"><i class="ph-bold ph-info"></i> Reglas de nombre</div>
+        <ul>
+          <!-- PROPUESTA -->
+          <li><i class="ph-bold ph-check"></i><span>En el texto corrido se escribe <strong>Blaze</strong>, con mayúscula inicial. En el logo y en títulos, en mayúsculas.</span></li>
+          <!-- Trazable: campaign.md, títulos aprobados por Felipe 2026-12-08 -->
+          <li><i class="ph-bold ph-check"></i><span>Un producto se firma como <strong>[Producto] by Blaze</strong>: "Novakey by Blaze".</span></li>
+          <!-- Trazable: nombres de campaign.md y del set de Figma -->
+          <li><i class="ph-bold ph-check"></i>Los nombres de producto se escriben tal como están en la caja: Black Mamba, Ember, Zero Lag, Shadowcore, Novakey, Specter-X, Driftcore.</li>
+        </ul>
+      </div>
+    </section>
+
+
+    <!-- 02 COLORES -->
+    <section class="section" id="colores">
+      <div class="section-header">
+        <div class="section-number">02 · Identidad</div>
+        <h2 class="section-title">Colores</h2>
+        <!-- Trazable: BrandDirection v1e, "Paleta". -->
+        <p class="section-desc">Cuatro neutros y un acento. Clic en cualquier color para copiar el HEX.</p>
+      </div>
+
+      <div class="color-grid">
+        <div class="swatch" onclick="copyHex('#0B0B0D')">
+          <div class="swatch-color" style="background:#0B0B0D;border-bottom:1px solid var(--linea)"><span class="on" style="color:#F4F4F2">Aa</span><div class="swatch-copy-hint"><i class="ph-bold ph-copy"></i>Copiar</div></div>
+          <div class="swatch-info"><div class="swatch-name">Negro Blaze</div><div class="swatch-hex">#0B0B0D</div><div class="swatch-rgb">RGB 11 · 11 · 13</div><div class="swatch-use">Base de todo. El campo de las cajas de 61 teclas.</div></div>
+        </div>
+        <div class="swatch" onclick="copyHex('#26272B')">
+          <div class="swatch-color" style="background:#26272B"><span class="on" style="color:#F4F4F2">Aa</span><div class="swatch-copy-hint"><i class="ph-bold ph-copy"></i>Copiar</div></div>
+          <div class="swatch-info"><div class="swatch-name">Grafito</div><div class="swatch-hex">#26272B</div><div class="swatch-rgb">RGB 38 · 39 · 43</div><div class="swatch-use">Superficies, tarjetas, piso de escena. La carcasa de la Driftcore.</div></div>
+        </div>
+        <div class="swatch" onclick="copyHex('#8C8F96')">
+          <div class="swatch-color" style="background:#8C8F96"><span class="on" style="color:#0B0B0D">Aa</span><div class="swatch-copy-hint dark"><i class="ph-bold ph-copy"></i>Copiar</div></div>
+          <div class="swatch-info"><div class="swatch-name">Acero</div><div class="swatch-hex">#8C8F96</div><div class="swatch-rgb">RGB 140 · 143 · 150</div><div class="swatch-use">Etiquetas y texto secundario. El logo impreso en la Driftcore.</div><div class="swatch-contrast">6,07:1 sobre negro</div></div>
+        </div>
+        <div class="swatch" onclick="copyHex('#F4F4F2')">
+          <div class="swatch-color" style="background:#F4F4F2"><span class="on" style="color:#0B0B0D">Aa</span><div class="swatch-copy-hint dark"><i class="ph-bold ph-copy"></i>Copiar</div></div>
+          <div class="swatch-info"><div class="swatch-name">Blanco</div><div class="swatch-hex">#F4F4F2</div><div class="swatch-rgb">RGB 244 · 244 · 242</div><div class="swatch-use">Logo y titulares.</div><div class="swatch-contrast">17,9:1 sobre negro</div></div>
+        </div>
+        <div class="swatch" onclick="copyHex('#D7191F')">
+          <div class="swatch-color" style="background:#D7191F"><span class="on" style="color:#F4F4F2">Aa</span><div class="swatch-copy-hint"><i class="ph-bold ph-copy"></i>Copiar</div></div>
+          <div class="swatch-info"><div class="swatch-name">Rojo Blaze</div><div class="swatch-hex">#D7191F</div><div class="swatch-rgb">RGB 215 · 25 · 31</div><div class="swatch-use">El único acento: el corte, la banda, el marcador, los chips. Un detalle por pieza.</div><div class="swatch-contrast">3,79:1 sobre negro · gráficos y títulos grandes<br>4,71:1 con texto blanco encima</div></div>
+        </div>
+      </div>
+
+      <div class="group-title">Proporción en una pieza</div>
+      <!-- Trazable: v1e, "Proporción aproximada en una pieza · 66 · 18 · 5 · 8 · 3" -->
+      <div class="proportion"><i style="flex:66;background:#0B0B0D"></i><i style="flex:18;background:#26272B"></i><i style="flex:5;background:#8C8F96"></i><i style="flex:8;background:#F4F4F2"></i><i style="flex:3;background:#D7191F"></i></div>
+      <p class="note">Aproximada: negro 66 · grafito 18 · acero 5 · blanco 8 · rojo 3.</p>
+
+      <div class="group-title">Las cajas no se tocan</div>
+      <div class="strip">
+        <figure><img src="assets/img/box-blackmamba.webp" alt="Caja Black Mamba"><figcaption>Black Mamba</figcaption></figure>
+        <figure><img src="assets/img/box-ember.webp" alt="Caja Ember"><figcaption>Ember</figcaption></figure>
+        <figure><img src="assets/img/box-driftcore.webp" alt="Caja Driftcore"><figcaption>Driftcore</figcaption></figure>
+        <figure><img src="assets/img/box-novakey.webp" alt="Caja Novakey"><figcaption>Novakey</figcaption></figure>
+        <figure><img src="assets/img/box-specterx.webp" alt="Caja Specter-X"><figcaption>Specter-X</figcaption></figure>
+        <figure><img src="assets/img/box-shadowcore.webp" alt="Caja Shadowcore"><figcaption>Shadowcore</figcaption></figure>
+      </div>
+      <!-- Trazable: v1e, "Cómo se llegó" -->
+      <p class="note">Las cajas usan cuatro lenguajes distintos. Son empaque impreso y quedan como están: la comunicación ordena, el empaque no se toca.</p>
+
+      <div class="rules">
+        <div class="rules-title"><i class="ph-bold ph-info"></i> Reglas de color</div>
+        <ul>
+          <li><i class="ph-bold ph-check"></i><span><strong>El rojo es el único acento.</strong> Un detalle por pieza; fuera del corte, el rojo aparece solo donde el producto lo trae.</span></li>
+          <!-- PROPUESTA: derivada de los contrastes medidos -->
+          <li><i class="ph-bold ph-check"></i>Texto chico sobre negro, en blanco o acero. El rojo sirve como texto solo en títulos grandes; para un chip, texto blanco sobre rojo.</li>
+          <li><i class="ph-bold ph-x no"></i>El RGB no es color de marca. La luz de color sale solo del producto encendido, nunca de fondos ni textos.</li>
+          <!-- PROPUESTA -->
+          <li><i class="ph-bold ph-x no"></i>Sin degradados de color ni colores extra. Si hace falta un gris intermedio, se usa grafito o acero.</li>
+        </ul>
+      </div>
+      <!-- Pendiente interno (campaign.md): confirmar el rojo contra el archivo de imprenta de las cajas. -->
+    </section>
+
+
+    <!-- 03 TIPOGRAFÍA -->
+    <section class="section" id="tipografia">
+      <div class="section-header">
+        <div class="section-number">03 · Identidad</div>
+        <h2 class="section-title">Tipografía</h2>
+        <!-- Trazable: v1e, "Tipografía". -->
+        <p class="section-desc">Dos familias de uso libre (SIL Open Font License). Montserrat para títulos y textos, IBM Plex Mono para specs y etiquetas.</p>
+      </div>
+
+      <div class="font-card">
+        <div class="font-card-name" style="font-size:1.875rem">Montserrat</div>
+        <div class="font-card-role">Títulos, nombres de producto y textos</div>
+        <div class="type-sample">ABCDEFGHIJKLMNÑOPQRSTUVWXYZ<br>0123456789</div>
+        <div class="font-weights">
+          <div class="font-weight-chip"><strong style="font-weight:900">Black 900</strong></div>
+          <div class="font-weight-chip"><strong style="font-weight:700">Bold 700</strong></div>
+          <div class="font-weight-chip"><span style="font-weight:500">Medium 500</span></div>
+        </div>
+      </div>
+
+      <div class="font-card">
+        <div class="font-card-name" style="font-family:var(--font-mono);font-size:1.75rem;font-weight:500;text-transform:none">IBM Plex Mono</div>
+        <div class="font-card-role">Specs, etiquetas y datos</div>
+        <div class="mono-sample">ABCDEFGHIJKLMNÑOPQRSTUVWXYZ<br>abcdefghijklmnñopqrstuvwxyz 0123456789</div>
+        <div class="font-weights">
+          <div class="font-weight-chip" style="font-family:var(--font-mono)">Medium 500</div>
+          <div class="font-weight-chip" style="font-family:var(--font-mono)">Regular 400</div>
+        </div>
+      </div>
+
+      <div class="group-title">Escala</div>
+      <!-- Trazable: v1e, muestras de tipografía. Contenido referencial. -->
+      <div class="scale">
+        <div class="scale-row"><span>Montserrat 900 · título</span><div style="font-weight:900;font-size:2.4rem;text-transform:uppercase;line-height:1">Black Mamba</div></div>
+        <div class="scale-row"><span>Montserrat 700 · subtítulo</span><div style="font-weight:700;font-size:1.3rem">Teclado mecánico 61 teclas</div></div>
+        <div class="scale-row"><span>Montserrat 500 · texto</span><div style="font-size:1rem;color:var(--tx2);line-height:1.6;max-width:520px">Texto de muestra para medir el color de lectura en párrafo sobre negro. No es copy para publicar.</div></div>
+        <div class="scale-row"><span>Plex Mono 500 · spec</span><div class="marker" style="font-family:var(--font-mono);font-size:1rem">Blue switch · 22 modos de luz · 61 teclas</div></div>
+      </div>
+      <p class="note">El marcador de tres barras rojas va antes de specs y etiquetas, a la altura de la letra.</p>
+
+      <div class="rules">
+        <div class="rules-title"><i class="ph-bold ph-info"></i> Reglas</div>
+        <ul>
+          <li><i class="ph-bold ph-check"></i>Títulos y nombres de producto en Montserrat 900, en mayúsculas.</li>
+          <li><i class="ph-bold ph-check"></i>Specs, etiquetas y datos técnicos en IBM Plex Mono: el tono de hoja de specs de las marcas de hardware.</li>
+          <li><i class="ph-bold ph-x no"></i>El glitch es del logo. Ningún texto se escribe en tipografía glitch ni lleva efecto glitch.</li>
+          <!-- PROPUESTA -->
+          <li><i class="ph-bold ph-check"></i>Si una herramienta no tiene IBM Plex Mono, el "by" y las etiquetas van en Montserrat 500, como en los videos IN-STORE.</li>
+        </ul>
+      </div>
+    </section>
+
+
+    <!-- 04 LOGO -->
+    <section class="section" id="logo">
+      <div class="section-header">
+        <div class="section-number">04 · Elementos</div>
+        <h2 class="section-title">Logo</h2>
+        <!-- Trazable: decisión de Felipe 2026-12-07 (el logo no se toca: está impreso en los productos) y v1e "Logo". -->
+        <p class="section-desc">El dibujo del logo no cambia: está impreso en los productos. Lo que ordena este manual son sus versiones y sus usos. Clic en el formato para descargar.</p>
+      </div>
+
+      <div class="logo-grid">
+        <div class="logo-card">
+          <div class="logo-canvas"><img src="assets/logos/BLZ-Logo-White-v1a.svg" alt="Logo Blaze blanco sobre negro"></div>
+          <div class="logo-card-info">
+            <div class="logo-card-name">Primario</div>
+            <div class="logo-card-use">Blanco sobre negro. Redes, banners, video, la landing.</div>
+            <div class="logo-card-formats">
+              <a class="format-badge" href="assets/logos/BLZ-Logo-White-v1a.svg" download><i class="ph-bold ph-download-simple"></i>SVG</a>
+              <a class="format-badge" href="assets/logos/BLZ-Logo-White-v1a.png" download><i class="ph-bold ph-download-simple"></i>PNG</a>
+            </div>
+          </div>
+        </div>
+        <div class="logo-card">
+          <div class="logo-canvas red"><img src="assets/logos/BLZ-Logo-White-v1a.svg" alt="Logo Blaze blanco sobre rojo"></div>
+          <div class="logo-card-info">
+            <div class="logo-card-name">Sobre rojo</div>
+            <div class="logo-card-use">Solo en blanco. Para piezas promocionales con banda o fondo rojo.</div>
+            <div class="logo-card-formats">
+              <a class="format-badge" href="assets/logos/BLZ-Logo-White-v1a.svg" download><i class="ph-bold ph-download-simple"></i>SVG</a>
+              <a class="format-badge" href="assets/logos/BLZ-Logo-White-v1a.png" download><i class="ph-bold ph-download-simple"></i>PNG</a>
+            </div>
+          </div>
+        </div>
+        <div class="logo-card">
+          <div class="logo-canvas light"><img src="assets/logos/BLZ-Logo-Black-v1a.svg" alt="Logo Blaze negro sobre blanco"></div>
+          <div class="logo-card-info">
+            <div class="logo-card-name">Negro sobre blanco</div>
+            <div class="logo-card-use">Fichas de producto y documentos sobre fondo claro.</div>
+            <div class="logo-card-formats">
+              <a class="format-badge" href="assets/logos/BLZ-Logo-Black-v1a.svg" download><i class="ph-bold ph-download-simple"></i>SVG</a>
+              <a class="format-badge" href="assets/logos/BLZ-Logo-Black-v1a.png" download><i class="ph-bold ph-download-simple"></i>PNG</a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="group-title">Área de respeto</div>
+      <div class="clear">
+        <div class="clear-box"><img src="assets/logos/BLZ-Logo-White-v1a.svg" alt="Logo Blaze con su área de respeto"></div>
+      </div>
+      <p class="note">Alrededor del logo queda libre, por cada lado, la altura de la B (línea punteada).</p>
+
+      <div class="group-title">Tamaños</div>
+      <div class="sizes">
+        <div class="size-item"><img src="assets/logos/BLZ-Logo-White-v1a.svg" alt="" style="width:280px"><span>280 px</span></div>
+        <div class="size-item"><img src="assets/logos/BLZ-Logo-White-v1a.svg" alt="" style="width:180px"><span>180 px</span></div>
+        <div class="size-item"><img src="assets/logos/BLZ-Logo-White-v1a.svg" alt="" style="width:120px"><span>120 px · mínimo en web</span></div>
+      </div>
+
+      <div class="group-title">La firma de producto</div>
+      <!-- Trazable: v1e "Cómo se trata" y campaign.md (Set de piezas en Figma). -->
+      <div class="lockup">
+        <div class="name">Novakey</div>
+        <div class="by">by <img src="assets/logos/BLZ-Logo-White-v1a.svg" alt="Blaze"></div>
+      </div>
+      <p class="note">El nombre del producto en Montserrat 900 y debajo "by" en IBM Plex Mono con el logo. En las piezas de detalle va al centro, lejos de la interfaz de redes de arriba y de abajo.</p>
+
+      <div class="group-title">En las piezas de campaña</div>
+      <div class="apps">
+        <figure><img src="assets/img/novakey-post.webp" alt="Post Novakey"><figcaption>Post 1080 x 1350</figcaption></figure>
+        <figure><img src="assets/img/novakey-story.webp" alt="Story Novakey"><figcaption>Story 1080 x 1920</figcaption></figure>
+        <figure><img src="assets/img/novakey-banner-desktop.webp" alt="Banner Novakey"><figcaption>Banner del home, escritorio</figcaption></figure>
+      </div>
+      <!-- Trazable: campaign.md, piezas de campaña aprobadas por Felipe 2026-12-08 -->
+      <p class="note">Logo Blaze arriba a la izquierda, pastilla weplay en el borde, chip rojo de categoría, título "[Producto] by Blaze" y estado DISPONIBLE con borde blanco, sobre un velo negro.</p>
+
+      <div class="group-title">Así no</div>
+      <div class="dont-grid">
+        <div class="dont"><div class="c"><img src="assets/img/dont-logo-red.svg" alt=""></div><div class="t"><i class="ph-bold ph-x"></i>Recolorear en rojo</div></div>
+        <div class="dont"><div class="c"><img src="assets/logos/BLZ-Logo-White-v1a.svg" alt="" style="filter:drop-shadow(4px 0 0 #D7191F) drop-shadow(-4px 0 0 #2BD9FE)"></div><div class="t"><i class="ph-bold ph-x"></i>Sumar glitch o efectos</div></div>
+        <div class="dont"><div class="c"><img src="assets/logos/BLZ-Logo-White-v1a.svg" alt="" style="transform:skewX(-18deg) scaleY(1.3)"></div><div class="t"><i class="ph-bold ph-x"></i>Inclinar o estirar</div></div>
+        <div class="dont"><div class="c" style="background:url(assets/img/raw-novakey-4999.webp) center/cover"><img src="assets/logos/BLZ-Logo-White-v1a.svg" alt=""></div><div class="t"><i class="ph-bold ph-x"></i>Sobre foto o fondo con ruido</div></div>
+      </div>
+
+      <div class="rules">
+        <div class="rules-title"><i class="ph-bold ph-info"></i> Reglas de uso</div>
+        <ul>
+          <li><i class="ph-bold ph-check"></i><span><strong>Tres versiones:</strong> blanco sobre negro, blanco sobre rojo y negro sobre blanco. Nunca rojo.</span></li>
+          <li><i class="ph-bold ph-check"></i>Mínimo 120 px de ancho en web.</li>
+          <!-- PROPUESTA -->
+          <li><i class="ph-bold ph-check"></i>En web se usa el SVG; en documentos y presentaciones, el PNG.</li>
+          <li><i class="ph-bold ph-x no"></i>El glitch ya vive en el logo. No se repite como efecto en textos ni fotos.</li>
+          <li><i class="ph-bold ph-x no"></i>El corte nunca pasa por encima del logo.</li>
+        </ul>
+      </div>
+      <!-- Pendiente interno: el vector es un calco del PNG de 440 px. Reemplazar si aparece el original de imprenta. -->
+    </section>
+
+
+    <!-- 05 ÁNGULO Y CORTE -->
+    <section class="section" id="corte">
+      <div class="section-header">
+        <div class="section-number">05 · Elementos</div>
+        <h2 class="section-title">Ángulo y corte</h2>
+        <!-- Trazable: v1e, "El corte". -->
+        <p class="section-desc">Un solo ángulo, 45°, el de la Z del logo. Corte, banda y marcador lo usan siempre. Nada de curvas ni ángulos sueltos.</p>
+      </div>
+
+      <div class="demo-grid">
+        <div class="demo"><div class="c angle"><em>45°</em></div><div class="t"><b>El ángulo</b><span>45°, sacado de la Z del logo. El único ángulo de la marca.</span></div></div>
+        <div class="demo"><div class="c cutdemo"><span><b>Ember</b></span></div><div class="t"><b>El corte</b><span>Una línea roja que cruza la pieza y parte el producto en dos. Se interrumpe detrás del nombre.</span></div></div>
+        <div class="demo"><div class="c"><div class="band"></div></div><div class="t"><b>La banda</b><span>Roja con dos franjas negras, siempre desde un borde. Solo en piezas promocionales.</span></div></div>
+        <div class="demo"><div class="c"><div class="markdemo"><span class="marker">Red switch</span></div></div><div class="t"><b>El marcador</b><span>Tres barras rojas antes de una etiqueta o spec, a la altura de la letra.</span></div></div>
+      </div>
+
+      <div class="group-title">El corte en las piezas de detalle</div>
+      <div class="detail-grid">
+        <figure><img src="assets/img/detail-novakey.webp" alt="Novakey"><figcaption>Novakey</figcaption></figure>
+        <figure><img src="assets/img/detail-blackmamba.webp" alt="Black Mamba"><figcaption>Black Mamba</figcaption></figure>
+        <figure><img src="assets/img/detail-driftcore.webp" alt="Driftcore"><figcaption>Driftcore</figcaption></figure>
+        <figure><img src="assets/img/detail-shadowcore.webp" alt="Shadowcore"><figcaption>Shadowcore</figcaption></figure>
+      </div>
+
+      <div class="group-title">En un carrusel</div>
+      <div class="carousel-row">
+        <img src="assets/img/carousel-01.webp" alt="Carrusel, slide 1"><img src="assets/img/carousel-02.webp" alt="Carrusel, slide 2"><img src="assets/img/carousel-03.webp" alt="Carrusel, slide 3">
+      </div>
+      <!-- Trazable: CLAUDE.md WePlay, "Diagonales en carrusel" (2026-12-08). -->
+      <p class="note">Una línea a 45° no puede cruzar varias slides. Cada slide lleva su corte en la misma posición y la continuidad la da una franja roja horizontal.</p>
+
+      <div class="rules">
+        <div class="rules-title"><i class="ph-bold ph-info"></i> Reglas</div>
+        <ul>
+          <li><i class="ph-bold ph-check"></i>Un corte por pieza. Pasa por el producto, nunca por un logo, y se interrumpe detrás de la firma.</li>
+          <li><i class="ph-bold ph-check"></i>La banda va en piezas promocionales (banners de oferta, headers de evento), una por pieza, anclada a un borde y nunca detrás de texto.</li>
+          <li><i class="ph-bold ph-check"></i>En escenas de producto no va banda: el rojo lo pone el producto y la diagonal aparece como corte.</li>
+          <li><i class="ph-bold ph-x no"></i>Las cajas traen una diagonal más parada. Es empaque impreso y no se toma como referencia.</li>
+        </ul>
+      </div>
+    </section>
+
+
+    <!-- 06 FOTO -->
+    <section class="section" id="foto">
+      <div class="section-header">
+        <div class="section-number">06 · Elementos</div>
+        <h2 class="section-title">Tratamiento de foto</h2>
+        <!-- Trazable: v1e, "Cómo se trata". -->
+        <p class="section-desc">Un producto por cuadro, de cerca y en clave baja. Todo sale de las fotos de bodega en caja de luz: no hace falta una sesión nueva.</p>
+      </div>
+
+      <div class="ba">
+        <figure><span class="tag">Foto de bodega</span><img src="assets/img/raw-novakey-4999.webp" alt="Novakey, foto de bodega sin tratar"><figcaption>Novakey · IMG_4999, tal como llega</figcaption></figure>
+        <figure><span class="tag on">Tratada</span><img src="assets/img/detail-novakey.webp" alt="Novakey tratada en clave baja con el corte"><figcaption>Clave baja, de cerca, con el corte y la firma</figcaption></figure>
+      </div>
+
+      <div class="group-title">Dónde va cada foto</div>
+      <div class="where">
+        <div class="font-card"><div class="font-card-name">Fichas de producto</div>
+          <!-- Trazable: CLAUDE.md WePlay, regla 14 (hardware) y regla 23. -->
+          <div class="font-card-sample">Foto 1: el producto oficial sobre blanco. Si hay foto de la caja, va al final de la galería como "Así llega".</div></div>
+        <div class="font-card"><div class="font-card-name">Redes, landing y video</div>
+          <div class="font-card-sample">Las fotos de bodega tratadas en clave baja, con el corte. Sirven para escena, detalle y campaña.</div></div>
+      </div>
+
+      <div class="rules">
+        <div class="rules-title"><i class="ph-bold ph-info"></i> Reglas</div>
+        <ul>
+          <li><i class="ph-bold ph-check"></i><span><strong>Un producto por cuadro</strong>, nunca grupos. El encuadre lo corta: se ve de cerca, no entero.</span></li>
+          <li><i class="ph-bold ph-check"></i>Clave baja: el fondo de la caja de luz pasa a negro y el producto se ilumina por los bordes, con una luz grafito detrás.</li>
+          <li><i class="ph-bold ph-check"></i>Se muestra lo que el producto tiene de diseño: las tres barras, el logo grabado, la rueda, las perillas rojas, las teclas.</li>
+          <li><i class="ph-bold ph-check"></i>De cerca, pero que se reconozca: si el producto no se entiende, se abre el cuadro.</li>
+          <li><i class="ph-bold ph-check"></i>Para leer texto sobre una foto, una franja de degradado limpia a todo el ancho o el velo de la pieza.</li>
+          <li><i class="ph-bold ph-x no"></i>Nunca una mancha difuminada detrás del texto: se ve sucia.</li>
+        </ul>
+      </div>
+    </section>
+
+
+    <!-- 07 DESCARGAS -->
+    <section class="section" id="descargas">
+      <div class="section-header">
+        <div class="section-number">07 · Recursos</div>
+        <h2 class="section-title">Descargas</h2>
+        <!-- PROPUESTA -->
+        <p class="section-desc">Archivos listos para usar.</p>
+      </div>
+
+      <div class="download-grid">
+        <div class="download-card featured">
+          <div class="download-icon"><i class="ph-bold ph-seal"></i></div>
+          <div class="download-title">Logo</div>
+          <div class="download-desc">Blanco y negro, en SVG (vector) y PNG transparente.</div>
+          <div class="download-contents"><span class="download-tag">SVG</span><span class="download-tag">PNG</span><span class="download-tag">4 archivos</span></div>
+          <a class="btn-download accent" href="assets/docs/BLZ-Logos-v1a.zip" download><i class="ph-bold ph-download-simple"></i>Descargar ZIP</a>
+        </div>
+        <div class="download-card">
+          <div class="download-icon"><i class="ph-bold ph-file-pdf"></i></div>
+          <div class="download-title">Manual en PDF</div>
+          <div class="download-desc">El mismo manual en láminas, para compartir o presentar.</div>
+          <div class="download-contents"><span class="download-tag">PDF</span><span class="download-tag">15 láminas</span><span class="download-tag">16:9</span></div>
+          <a class="btn-download" href="assets/docs/Blaze-BrandManual-v1a.pdf" download><i class="ph-bold ph-download-simple"></i>Descargar PDF</a>
+        </div>
+        <div class="download-card">
+          <div class="download-icon"><i class="ph-bold ph-text-aa"></i></div>
+          <div class="download-title">Montserrat</div>
+          <div class="download-desc">Títulos y textos. Gratuita, SIL Open Font License.</div>
+          <div class="download-contents"><span class="download-tag">SIL OFL</span><span class="download-tag">500 · 700 · 900</span></div>
+          <a class="btn-download" href="https://fonts.google.com/specimen/Montserrat" target="_blank" rel="noopener"><i class="ph-bold ph-arrow-square-out"></i>Google Fonts</a>
+        </div>
+        <div class="download-card">
+          <div class="download-icon"><i class="ph-bold ph-code"></i></div>
+          <div class="download-title">IBM Plex Mono</div>
+          <div class="download-desc">Specs y etiquetas. Gratuita, SIL Open Font License.</div>
+          <div class="download-contents"><span class="download-tag">SIL OFL</span><span class="download-tag">400 · 500</span></div>
+          <a class="btn-download" href="https://fonts.google.com/specimen/IBM+Plex+Mono" target="_blank" rel="noopener"><i class="ph-bold ph-arrow-square-out"></i>Google Fonts</a>
+        </div>
+      </div>
+    </section>
+
+    <footer class="evo-foot">
+      <span class="evo"><img src="assets/img/EVO-logo.svg" alt="EVO">EVO Communication Lab</span>
+      <span>Para WePlay · Blaze, manual de marca v1 · Diciembre 2026</span>
+    </footer>
+
+  </main>
+</div>
+
+<script>
+function copyHex(hex){navigator.clipboard.writeText(hex).then(()=>{const t=document.getElementById('toast');t.textContent=hex+' copiado';t.classList.add('show');setTimeout(()=>t.classList.remove('show'),2000)})}
+function toggleMenu(){const m=document.getElementById('mobile-menu'),i=document.getElementById('menu-icon');const o=m.classList.toggle('open');i.className=o?'ph-bold ph-x':'ph-bold ph-list'}
+function closeMenu(){document.getElementById('mobile-menu').classList.remove('open');document.getElementById('menu-icon').className='ph-bold ph-list'}
+const sections=document.querySelectorAll('section[id], div[id="identidad"]'),navLinks=document.querySelectorAll('.nav-link');
+const observer=new IntersectionObserver(es=>{es.forEach(e=>{if(e.isIntersecting){navLinks.forEach(l=>l.classList.remove('active'));document.querySelectorAll('.nav-link[href="#'+e.target.id+'"]').forEach(a=>a.classList.add('active'))}})},{threshold:.3});
+sections.forEach(s=>observer.observe(s));
+</script>
+</body>
+</html>

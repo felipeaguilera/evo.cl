@@ -355,6 +355,30 @@ a.format-badge:hover { background: var(--petroleo); color: var(--blanco); }
   #colores, #tipografia, #logotipos, #voz, #descargas { page-break-before: always; }
   .swatch, .font-card, .logo-card, .voice-card, .download-card, .type-specimen { page-break-inside: avoid; }
 }
+
+/* 06 Excel (v1b) */
+.xl-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:14px;margin-top:8px}
+.xl-role{background:var(--blanco);border:1px solid var(--linea);border-radius:var(--r-lg);padding:18px}
+.xl-role h4{font-size:.92rem;font-weight:600;margin:14px 0 4px;color:var(--tx)}
+.xl-role p{font-size:.82rem;color:var(--tx2);line-height:1.5}
+.xl-role code{display:block;margin-top:8px;font-size:.74rem;color:var(--tx3)}
+.xl-btn{font:700 13px Arial,Helvetica,sans-serif;height:32px;padding:0 16px;border-radius:4px;border:0;color:#fff;box-shadow:0 2px 0 rgba(0,0,0,.25),0 3px 6px rgba(0,0,0,.1);cursor:default}
+.xl-btn.act{background:#1F64B5}.xl-btn.env{background:#128055}.xl-btn.del{background:#B3261E}
+.xl-btn.nav{background:#fff;color:#0E3A44;border:1.5px solid #0E3A44}.xl-btn.sec{background:#fff;color:#1F64B5;border:1.5px solid #1F64B5}
+.xl-chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:6px}
+.xl-chip{font:700 12px Arial,Helvetica,sans-serif;padding:5px 12px;border-radius:3px}
+.xl-bar{display:flex;border-radius:4px;overflow:hidden;margin-top:6px}
+.xl-bar div{flex:1;padding:12px 10px;color:#fff;font:700 12px Arial,Helvetica,sans-serif}
+.xl-bar div span{display:block;font-weight:400;font-size:11px;opacity:.85;margin-top:2px}
+.xl-sheet{background:var(--blanco);border:1px solid var(--linea);border-radius:var(--r-lg);padding:22px;font-family:Arial,Helvetica,sans-serif;overflow-x:auto}
+.xl-sheet .t{font-size:18px;font-weight:700;color:#0E3A44}.xl-sheet .m{font-size:12px;color:#527279;margin:4px 0 14px}
+.xl-sheet .bar{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:12px}
+.xl-sheet table{border-collapse:collapse;width:100%;font-size:12px;min-width:560px}
+.xl-sheet th{background:#0E3A44;color:#fff;text-align:left;padding:6px 8px}
+.xl-sheet td{padding:5px 8px;border-bottom:1px solid #E4EBEE}
+.xl-sheet tr:nth-child(even) td{background:#F7FAFB}
+.xl-sheet .tot td{background:#D6E0E4!important;font-weight:700;color:#0E3A44;border-bottom:2px solid #0E3A44}
+.xl-sheet .n{text-align:right}.xl-sheet .neg{color:#E00000}
 </style>
 </head>
 <body>
@@ -373,6 +397,7 @@ a.format-badge:hover { background: var(--petroleo); color: var(--blanco); }
     <a class="nav-link" href="#tipografia" onclick="closeMenu()"><i class="ph ph-text-aa"></i>Tipografía</a>
     <a class="nav-link" href="#logotipos" onclick="closeMenu()"><i class="ph ph-circle-half"></i>Logotipos</a>
     <a class="nav-link" href="#voz" onclick="closeMenu()"><i class="ph ph-chat-text"></i>Voz</a>
+    <a class="nav-link" href="#excel" onclick="closeMenu()"><i class="ph ph-table"></i>Excel</a>
     <a class="nav-link" href="#descargas" onclick="closeMenu()"><i class="ph ph-download-simple"></i>Descargas</a>
   </div>
 </div>
@@ -393,12 +418,13 @@ a.format-badge:hover { background: var(--petroleo); color: var(--blanco); }
       <div class="nav-section-label">Elementos</div>
       <a class="nav-link" href="#logotipos"><i class="ph ph-circle-half"></i>Logotipos</a>
       <a class="nav-link" href="#voz"><i class="ph ph-chat-text"></i>Voz</a>
+      <a class="nav-link" href="#excel"><i class="ph ph-table"></i>Excel</a>
       <div class="nav-section-label">Recursos</div>
       <a class="nav-link" href="#descargas"><i class="ph ph-download-simple"></i>Descargas</a>
     </nav>
     <div class="sidebar-footer">
       <div>CAi Electrónica</div>
-      <div>v1 · Diciembre 2026</div>
+      <div>v1b · Diciembre 2026</div>
     </div>
   </aside>
 
@@ -757,10 +783,88 @@ a.format-badge:hover { background: var(--petroleo); color: var(--blanco); }
     </section>
 
 
-    <!-- 06 DESCARGAS -->
+    <!-- 06 EXCEL (v1b, 2026-12-14). Principio y roles de botón: dirección de Felipe
+         2026-12-14 (botones con función clara, la marca no pasa por encima del rojo
+         de negativos ni de colores de gráficos distinguibles). Textos: PROPUESTA. -->
+    <section class="section" id="excel">
+      <div class="section-header">
+        <div class="section-number">06 · Elementos</div>
+        <h2 class="section-title">Excel</h2>
+        <p class="section-desc">En los libros de Excel la marca viste y la función manda. Títulos, encabezados y logo llevan la marca; botones, estados, negativos y gráficos siguen las convenciones que cualquier usuario de Excel ya lee. Todo en Arial, porque las fuentes de marca no están instaladas en los equipos de los clientes.</p>
+      </div>
+
+      <div class="group-title">Hoja tipo</div>
+      <div class="xl-sheet">
+        <div class="t">Libro de Ventas</div>
+        <div class="m">CAIELE · desde 01-01-2025 · actualizado 14-12-2026 13:34</div>
+        <div class="bar"><button class="xl-btn act">Actualizar ventas</button><button class="xl-btn env">Exportar PDF</button><button class="xl-btn del">Soltar filtros</button><span style="flex:1"></span><button class="xl-btn nav">Inicio</button></div>
+        <table>
+          <tr><th>Fecha</th><th>Folio</th><th>Cliente</th><th class="n">Neto</th><th class="n">Total</th><th>Estado DTE</th></tr>
+          <tr class="tot"><td colspan="3">Total filtrado</td><td class="n">1.928.400</td><td class="n">2.294.796</td><td></td></tr>
+          <tr><td>26-11-2026</td><td>6547</td><td>Cliente A SpA</td><td class="n">289.243</td><td class="n">344.199</td><td><span class="xl-chip" style="background:#E3F3EC;color:#128055">OK</span></td></tr>
+          <tr><td>25-11-2026</td><td>6546</td><td>Cliente B Ltda.</td><td class="n">1.120.000</td><td class="n">1.332.800</td><td><span class="xl-chip" style="background:#FFF3CD;color:#7A5200">OK con reparos</span></td></tr>
+          <tr><td>23-11-2026</td><td>NC 211</td><td>Cliente D SpA</td><td class="n neg">-120.843</td><td class="n neg">-143.803</td><td><span class="xl-chip" style="background:#F8D7DA;color:#8C1D18">Rechazado SII</span></td></tr>
+        </table>
+      </div>
+      <p class="note">Título en petróleo, línea de contexto, barra de botones (acción principal primero, navegación al final), fila de totales y tabla con el estilo CAi.</p>
+
+      <div class="group-title">Botones: el color dice qué hace</div>
+      <div class="xl-grid">
+        <div class="xl-role"><button class="xl-btn act">Actualizar clientes</button><h4>Actualizar</h4><p>Traer desde Softland, actualizar, recalcular. La acción principal de la hoja.</p><code>#1F64B5 · caiActualizar</code></div>
+        <div class="xl-role"><button class="xl-btn env">Generar correo</button><h4>Enviar</h4><p>Algo sale del libro: correo, PDF, exportar.</p><code>#128055 · caiEnviar</code></div>
+        <div class="xl-role"><button class="xl-btn del">Soltar filtros</button><h4>Limpiar</h4><p>Deshacer, limpiar o borrar. En rojo para pensarlo antes del clic.</p><code>#B3261E · caiLimpiar</code></div>
+        <div class="xl-role"><button class="xl-btn nav">Inicio</button><h4>Navegar</h4><p>Ir a otra hoja o volver al inicio. No cambia datos.</p><code>Contorno #0E3A44 · caiNavegar</code></div>
+        <div class="xl-role"><button class="xl-btn sec">Ordenar por vencimiento</button><h4>Secundario</h4><p>Ordenar, filtros menores, herramientas de apoyo.</p><code>Contorno #1F64B5 · caiSecundario</code></div>
+      </div>
+
+      <div class="group-title">Estados</div>
+      <div class="xl-chips">
+        <span class="xl-chip" style="background:#E3F3EC;color:#128055">OK</span>
+        <span class="xl-chip" style="background:#FFF3CD;color:#7A5200">Con reparos</span>
+        <span class="xl-chip" style="background:#E6ECEF;color:#3E5A61">Pendiente</span>
+        <span class="xl-chip" style="background:#F8D7DA;color:#8C1D18">Rechazado / Error</span>
+      </div>
+
+      <div class="group-title">Tramos de vencimiento</div>
+      <div class="xl-bar">
+        <div style="background:#17A16A">Vigente<span>#17A16A</span></div>
+        <div style="background:#D9A21B">1-30 días<span>#D9A21B</span></div>
+        <div style="background:#D97A1E">31-60<span>#D97A1E</span></div>
+        <div style="background:#C9541F">61-90<span>#C9541F</span></div>
+        <div style="background:#B3261E">91 y más<span>#B3261E</span></div>
+      </div>
+      <p class="note">De verde a rojo: la urgencia se lee sin leyenda. Solo para antigüedad o riesgo, nunca para categorías.</p>
+
+      <div class="group-title">Gráficos</div>
+      <div class="xl-bar">
+        <div style="background:#0E3A44">1 Petróleo<span>#0E3A44</span></div>
+        <div style="background:#1F64B5">2 Azul<span>#1F64B5</span></div>
+        <div style="background:#17A16A">3 Verde<span>#17A16A</span></div>
+        <div style="background:#D9A21B">4 Ámbar<span>#D9A21B</span></div>
+        <div style="background:#7A5AA6">5 Ciruela<span>#7A5AA6</span></div>
+        <div style="background:#8AA4AC">6 Gris petróleo<span>#8AA4AC</span></div>
+      </div>
+      <p class="note">Series en este orden. Una sola serie va en petróleo, con azul solo para destacar un punto. Si el dashboard también muestra tramos, los gráficos parten por petróleo y azul y no usan el verde.</p>
+
+      <div class="rules">
+        <div class="rules-title"><i class="ph-bold ph-info"></i> Reglas en Excel</div>
+        <ul>
+          <li><i class="ph-bold ph-check"></i><span><strong>Arial en todo:</strong> celdas, botones, gráficos y formularios.</span></li>
+          <li><i class="ph-bold ph-check"></i>Negativos en rojo, con el formato de número de Excel.</li>
+          <li><i class="ph-bold ph-check"></i>Botones planos, redondeados, con sombra suave y efecto al presionar. Texto con verbo: "Actualizar clientes".</li>
+          <li><i class="ph-bold ph-check"></i>Logo arriba a la derecha, en su proporción, nunca estirado.</li>
+          <li><i class="ph-bold ph-check"></i>Las macros usan los colores del módulo CAI_Marca, no RGB escritos a mano.</li>
+          <li><i class="ph-bold ph-x no"></i>Cambiar el estilo nunca cambia la lógica: fórmulas, consultas y nombres de macros quedan igual.</li>
+          <li><i class="ph-bold ph-x no"></i>Sin todo petróleo ni todo verde: un botón tiene que verse como botón.</li>
+        </ul>
+      </div>
+    </section>
+
+
+    <!-- 07 DESCARGAS -->
     <section class="section" id="descargas">
       <div class="section-header">
-        <div class="section-number">06 · Recursos</div>
+        <div class="section-number">07 · Recursos</div>
         <h2 class="section-title">Descargas</h2>
         <!-- PROPUESTA -->
         <p class="section-desc">Archivos listos para usar: el kit completo en un solo zip, o un zip por tipo.</p>
@@ -774,7 +878,7 @@ a.format-badge:hover { background: var(--petroleo); color: var(--blanco); }
           <div class="download-contents">
             <span class="download-tag">SVG</span><span class="download-tag">PNG</span><span class="download-tag">TTF</span><span class="download-tag">WOFF2</span><span class="download-tag">Skill</span>
           </div>
-          <a class="btn-download accent" href="assets/docs/CAI-BrandKit-v1a.zip" download><i class="ph-bold ph-download-simple"></i>Descargar ZIP</a>
+          <a class="btn-download accent" href="assets/docs/CAI-BrandKit-v1b.zip" download><i class="ph-bold ph-download-simple"></i>Descargar ZIP</a>
         </div>
 
         <div class="download-card">
@@ -801,11 +905,22 @@ a.format-badge:hover { background: var(--petroleo); color: var(--blanco); }
           <div class="download-icon"><i class="ph-bold ph-sparkle"></i></div>
           <div class="download-title">Brand skill</div>
           <!-- PROPUESTA -->
-          <div class="download-desc">La versión del kit para asistentes de IA: reglas en texto, logos, fuentes y tokens CSS en un solo zip. Se carga como skill para que lo que se genere con IA salga con la marca.</div>
+          <div class="download-desc">La versión del kit para asistentes de IA: reglas en texto, logos, fuentes, tokens CSS y la guía de Excel en un solo zip. Se carga como skill para que lo que se genere con IA salga con la marca.</div>
           <div class="download-contents">
-            <span class="download-tag">ZIP</span><span class="download-tag">SKILL.md</span><span class="download-tag">v1a</span>
+            <span class="download-tag">ZIP</span><span class="download-tag">SKILL.md</span><span class="download-tag">Excel</span><span class="download-tag">v1b</span>
           </div>
-          <a class="btn-download" href="assets/docs/CAI-BrandSkill-v1a.zip" download><i class="ph-bold ph-download-simple"></i>Descargar ZIP</a>
+          <a class="btn-download" href="assets/docs/CAI-BrandSkill-v1b.zip" download><i class="ph-bold ph-download-simple"></i>Descargar ZIP</a>
+        </div>
+
+        <div class="download-card">
+          <div class="download-icon"><i class="ph-bold ph-table"></i></div>
+          <div class="download-title">Módulo Excel</div>
+          <!-- PROPUESTA -->
+          <div class="download-desc">CAI_Marca.bas: colores de marca como constantes, tema del libro, estilo de tabla CAi, botones por tipo con efecto al presionar y etiquetas de estado y tramo. Se importa en el editor de VBA (Alt+F11).</div>
+          <div class="download-contents">
+            <span class="download-tag">VBA</span><span class="download-tag">.bas</span>
+          </div>
+          <a class="btn-download" href="assets/docs/CAI_Marca.bas" download><i class="ph-bold ph-download-simple"></i>Descargar .bas</a>
         </div>
       </div>
     </section>

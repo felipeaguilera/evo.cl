@@ -379,6 +379,12 @@ a.format-badge:hover { background: var(--petroleo); color: var(--blanco); }
 .xl-sheet tr:nth-child(even) td{background:#F7FAFB}
 .xl-sheet .tot td{background:#D6E0E4!important;font-weight:700;color:#0E3A44;border-bottom:2px solid #0E3A44}
 .xl-sheet .n{text-align:right}.xl-sheet .neg{color:#E00000}
+/* 07 Correo (v1c) */
+.sig-card{background:var(--blanco);border:1px solid var(--linea);border-radius:var(--r-lg);padding:28px;overflow-x:auto}
+.sig-actions{margin-top:22px}
+.sig-actions .btn-download{border:0;cursor:pointer;font-family:inherit;display:inline-flex;width:auto;padding-left:28px;padding-right:28px}
+.sig-steps{margin:6px 0 0;padding-left:20px;color:var(--tx);font-size:.92rem;line-height:1.7}
+.sig-steps li::marker{color:var(--verde);font-weight:600}
 </style>
 </head>
 <body>
@@ -398,6 +404,7 @@ a.format-badge:hover { background: var(--petroleo); color: var(--blanco); }
     <a class="nav-link" href="#logotipos" onclick="closeMenu()"><i class="ph ph-circle-half"></i>Logotipos</a>
     <a class="nav-link" href="#voz" onclick="closeMenu()"><i class="ph ph-chat-text"></i>Voz</a>
     <a class="nav-link" href="#excel" onclick="closeMenu()"><i class="ph ph-table"></i>Excel</a>
+    <a class="nav-link" href="#correo" onclick="closeMenu()"><i class="ph ph-envelope-simple"></i>Correo</a>
     <a class="nav-link" href="#descargas" onclick="closeMenu()"><i class="ph ph-download-simple"></i>Descargas</a>
   </div>
 </div>
@@ -419,12 +426,13 @@ a.format-badge:hover { background: var(--petroleo); color: var(--blanco); }
       <a class="nav-link" href="#logotipos"><i class="ph ph-circle-half"></i>Logotipos</a>
       <a class="nav-link" href="#voz"><i class="ph ph-chat-text"></i>Voz</a>
       <a class="nav-link" href="#excel"><i class="ph ph-table"></i>Excel</a>
+      <a class="nav-link" href="#correo"><i class="ph ph-envelope-simple"></i>Correo</a>
       <div class="nav-section-label">Recursos</div>
       <a class="nav-link" href="#descargas"><i class="ph ph-download-simple"></i>Descargas</a>
     </nav>
     <div class="sidebar-footer">
       <div>CAi Electrónica</div>
-      <div>v1b · Diciembre 2026</div>
+      <div>v1c · Diciembre 2026</div>
     </div>
   </aside>
 
@@ -861,10 +869,59 @@ a.format-badge:hover { background: var(--petroleo); color: var(--blanco); }
     </section>
 
 
-    <!-- 07 DESCARGAS -->
+    <!-- 07 CORREO (v1c, 2026-12-18). Firma de Gmail: tabla con estilos en línea, Arial y logo PNG alojado acá. -->
+    <section class="section" id="correo">
+      <div class="section-header">
+        <div class="section-number">07 · Elementos</div>
+        <h2 class="section-title">Correo</h2>
+        <p class="section-desc">La firma de correo de CAi, lista para pegar en Gmail. Va en Arial porque los programas de correo no cargan las fuentes de marca, y los puntos verdes del logo hacen de viñetas.</p>
+      </div>
+
+      <div class="group-title">Firma</div>
+      <div class="sig-card">
+        <div id="sig">
+<table cellpadding="0" cellspacing="0" border="0" role="presentation" style="border-collapse:collapse;font-family:Arial,Helvetica,sans-serif;color:#0E3A44;">
+  <tr>
+    <td valign="middle" style="padding:0 20px 0 0;vertical-align:middle;"><img src="https://evo.cl/clientes/cai/brand-kit/assets/logos/CAI-Logo-Positive-Email-v1a.png" width="120" height="81" alt="CAi Electrónica" style="display:block;width:120px;height:81px;border:0;outline:none;"></td>
+    <td valign="middle" style="padding:2px 0 2px 20px;border-left:1px solid #DDE3E5;vertical-align:middle;">
+      <div style="font-family:Arial,Helvetica,sans-serif;font-size:16px;line-height:20px;font-weight:bold;color:#0E3A44;">José Luis Marco</div>
+      <div style="font-family:Arial,Helvetica,sans-serif;font-size:13px;line-height:18px;color:#517178;padding:0 0 10px 0;">Gerente / Socio</div>
+      <div style="font-family:Arial,Helvetica,sans-serif;font-size:13px;line-height:20px;color:#0E3A44;"><span style="color:#17A16A;">&#9679;</span>&nbsp;&nbsp;<a href="tel:+56992400810" style="color:#0E3A44;text-decoration:none;">+56 9 9240 0810</a></div>
+      <div style="font-family:Arial,Helvetica,sans-serif;font-size:13px;line-height:20px;color:#0E3A44;"><span style="color:#17A16A;">&#9679;</span>&nbsp;&nbsp;<a href="mailto:jlmarco@cai-informatica.cl" style="color:#0E3A44;text-decoration:none;">jlmarco@cai-informatica.cl</a></div>
+    </td>
+  </tr>
+</table>
+        </div>
+        <div class="sig-actions">
+          <button type="button" class="btn-download accent" onclick="copySignature()"><i class="ph-bold ph-copy"></i>Copiar firma</button>
+        </div>
+      </div>
+
+      <div class="group-title">Instalarla en Gmail</div>
+      <ol class="sig-steps">
+        <li>En Gmail, abre el engranaje y elige <strong>Ver toda la configuración</strong>.</li>
+        <li>En <strong>General</strong>, baja hasta <strong>Firma</strong> y haz clic en <strong>Crear</strong>.</li>
+        <li>Pega la firma en el cuadro de texto (Ctrl+V), reemplazando la anterior.</li>
+        <li>En <strong>Valores predeterminados de firma</strong>, elígela para mensajes nuevos y respuestas.</li>
+        <li>Al final de la página, <strong>Guardar cambios</strong>.</li>
+      </ol>
+
+      <div class="rules">
+        <div class="rules-title"><i class="ph-bold ph-info"></i> Reglas en correo</div>
+        <ul>
+          <li><i class="ph-bold ph-check"></i>Para otra persona del equipo: pegar la firma y cambiar nombre, cargo, teléfono y correo directo en Gmail.</li>
+          <li><i class="ph-bold ph-check"></i>Logo positivo con bajada, a 120 px de ancho, siempre a la izquierda.</li>
+          <li><i class="ph-bold ph-check"></i>Teléfono en formato +56 9 XXXX XXXX y correo en minúsculas.</li>
+          <li><i class="ph-bold ph-x no"></i>Sin íconos, frases ni banners agregados: la firma se mantiene así de simple.</li>
+        </ul>
+      </div>
+    </section>
+
+
+    <!-- 08 DESCARGAS -->
     <section class="section" id="descargas">
       <div class="section-header">
-        <div class="section-number">07 · Recursos</div>
+        <div class="section-number">08 · Recursos</div>
         <h2 class="section-title">Descargas</h2>
         <!-- PROPUESTA -->
         <p class="section-desc">Archivos listos para usar: el kit completo en un solo zip, o un zip por tipo.</p>
@@ -937,6 +994,18 @@ function copyHex(hex) {
     t.classList.add('show');
     setTimeout(() => t.classList.remove('show'), 2000);
   });
+}
+
+// Copy signature (rich HTML for Gmail)
+function copySignature() {
+  const el = document.getElementById('sig');
+  const r = document.createRange(); r.selectNodeContents(el);
+  const sel = window.getSelection(); sel.removeAllRanges(); sel.addRange(r);
+  let ok = false; try { ok = document.execCommand('copy'); } catch(e) {}
+  sel.removeAllRanges();
+  const t = document.getElementById('toast');
+  t.textContent = ok ? 'Firma copiada, pégala en Gmail' : 'Selecciona la firma y copia con Ctrl+C';
+  t.classList.add('show'); setTimeout(() => t.classList.remove('show'), 2500);
 }
 
 // Mobile menu

@@ -4,17 +4,17 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>El Botín del Alicanto · Brand Kit</title>
-<link rel="icon" type="image/svg+xml" href="assets/logos/BDA-Iso-v1g.svg">
+<link rel="icon" type="image/svg+xml" href="assets/logos/BDA-Iso-Small-v2b.svg">
 
 <!-- ================================================================
-     BRAND KIT · El Botín del Alicanto · Release 1 (2026-11-18)
+     BRAND KIT · El Botín del Alicanto · Release 2 (2026-12-29)
      Estructura copiada a mano de clientes/sagner/brand-kit/.
-     Fuente única de contenido: 21.13 Botin de Alicanto/Kit/ y BDA-BrandSkill-v1b.zip.
+     Fuente única de contenido: 21.13 Botin de Alicanto/Kit/ y BDA-BrandSkill-v2a.zip.
      Los comentarios PROPUESTA marcan texto redactado por EVO,
      no trazable a Felipe, Paco ni al Kit: pendiente de aprobación.
      ================================================================ -->
 
-<link rel="stylesheet" href="assets/fonts/fonts.css">
+<link rel="stylesheet" href="assets/fonts/fonts-r2.css">
 <script src="https://unpkg.com/@phosphor-icons/web"></script>
 
 <style>
@@ -36,8 +36,8 @@
   --oro-10:       rgba(232,181,58,.10);
   --rombo:        polygon(50% 0,100% 50%,50% 100%,0 50%);
 
-  --font-heading: 'Chakra Petch', 'Arial Narrow', sans-serif;
-  --font-body:    'Bai Jamjuree', system-ui, sans-serif;
+  --font-heading: 'Saira', 'Arial Narrow', sans-serif;
+  --font-body:    'Rubik', system-ui, sans-serif;
 
   --sidebar-w: 220px;
   --r-sm: 2px; --r-md: 4px; --r-lg: 8px;
@@ -132,7 +132,7 @@ a { color: inherit; text-decoration: none; }
 .section-number::before { content: ''; display: block; width: 9px; height: 9px; background: var(--oro); clip-path: var(--rombo); }
 .section-title {
   font-family: var(--font-heading);
-  font-size: 1.875rem; font-weight: 700; letter-spacing: 0; line-height: 1.15;
+  font-size: 1.875rem; font-weight: 800; letter-spacing: 0; line-height: 1.15;
   color: var(--oro); margin-bottom: 10px;
 }
 .section-desc { font-size: 1rem; color: var(--tx2); line-height: 1.65; max-width: 640px; }
@@ -160,7 +160,7 @@ a { color: inherit; text-decoration: none; }
 }
 .hero-section h1 {
   font-family: var(--font-heading);
-  font-size: clamp(2.25rem, 4.5vw, 3.5rem); font-weight: 700;
+  font-size: clamp(2.25rem, 4.5vw, 3.5rem); font-weight: 900;
   color: var(--hueso); margin-bottom: 10px; line-height: 1.02; text-transform: uppercase;
 }
 .hero-section h1 span { color: var(--oro); }
@@ -364,9 +364,17 @@ a.format-badge:hover { background: var(--oro); color: var(--noche); }
   .print-header-right { text-align: right; font-size: 8pt; color: var(--tx2); line-height: 1.6; }
   .hero-art { display: none; }
   .section { page-break-inside: avoid; }
-  #colores, #tipografia, #logotipos, #personaje, #formas, #voz, #descargas { page-break-before: always; }
+  #colores, #tipografia, #logotipos, #personaje, #formas, #voz, #correo, #descargas { page-break-before: always; }
   .swatch, .font-card, .logo-card, .voice-card, .download-card, .type-specimen, .messaging-block, .component-block, .pose-card { page-break-inside: avoid; }
 }
+.btn-download { font-family: var(--font-body); font-size: .95rem; font-weight: 500; letter-spacing: 0; text-transform: none; }
+/* CORREO */
+.sig-card { background: #fff; border-radius: var(--r-lg); padding: 28px; overflow-x: auto; }
+.sig-card td { white-space: nowrap; }
+.btn-download.sig-btn { width: auto; margin: 16px 0 8px; padding: 12px 24px; cursor: pointer; }
+.sig-steps { padding-left: 20px; color: var(--tx2); font-size: .95rem; line-height: 1.75; }
+.sig-steps li::marker { color: var(--oro); font-weight: 600; }
+.sig-steps strong { color: var(--hueso); font-weight: 600; }
 </style>
 </head>
 <body>
@@ -376,7 +384,7 @@ a.format-badge:hover { background: var(--oro); color: var(--noche); }
 <!-- MOBILE NAV -->
 <div class="mobile-nav">
   <div class="mobile-nav-inner">
-    <a href="#identidad"><img class="mobile-nav-logo" src="assets/logos/BDA-Lockup-v1g.svg" alt="El Botín del Alicanto"></a>
+    <a href="#identidad"><img class="mobile-nav-logo" src="assets/logos/BDA-Lockup-v2b.svg" alt="El Botín del Alicanto"></a>
     <button class="mobile-menu-btn" onclick="toggleMenu()" aria-label="Menú"><i class="ph-bold ph-list" id="menu-icon"></i></button>
   </div>
   <div class="mobile-menu" id="mobile-menu">
@@ -387,6 +395,7 @@ a.format-badge:hover { background: var(--oro); color: var(--noche); }
     <a class="nav-link" href="#personaje" onclick="closeMenu()"><i class="ph ph-bird"></i>Personaje</a>
     <a class="nav-link" href="#formas" onclick="closeMenu()"><i class="ph ph-diamond"></i>Formas y sistema</a>
     <a class="nav-link" href="#voz" onclick="closeMenu()"><i class="ph ph-chat-text"></i>Voz de marca</a>
+    <a class="nav-link" href="#correo" onclick="closeMenu()"><i class="ph ph-envelope-simple"></i>Correo</a>
     <a class="nav-link" href="#descargas" onclick="closeMenu()"><i class="ph ph-download-simple"></i>Descargas</a>
   </div>
 </div>
@@ -396,8 +405,8 @@ a.format-badge:hover { background: var(--oro); color: var(--noche); }
   <!-- SIDEBAR -->
   <aside class="sidebar">
     <div class="sidebar-brand">
-      <a href="#identidad"><img class="sidebar-logo" src="assets/logos/BDA-Lockup-v1g.svg" alt="El Botín del Alicanto"></a>
-      <div class="sidebar-tagline">Brand Kit · Release 1</div>
+      <a href="#identidad"><img class="sidebar-logo" src="assets/logos/BDA-Lockup-v2b.svg" alt="El Botín del Alicanto"></a>
+      <div class="sidebar-tagline">Brand Kit · Release 2</div>
     </div>
     <nav class="sidebar-nav">
       <div class="nav-section-label">Identidad</div>
@@ -410,6 +419,7 @@ a.format-badge:hover { background: var(--oro); color: var(--noche); }
       <a class="nav-link" href="#formas"><i class="ph ph-diamond"></i>Formas y sistema</a>
       <div class="nav-section-label">Comunicación</div>
       <a class="nav-link" href="#voz"><i class="ph ph-chat-text"></i>Voz de marca</a>
+      <a class="nav-link" href="#correo"><i class="ph ph-envelope-simple"></i>Correo</a>
       <div class="nav-section-label">Recursos</div>
       <a class="nav-link" href="#descargas"><i class="ph ph-download-simple"></i>Descargas</a>
     </nav>
@@ -425,22 +435,22 @@ a.format-badge:hover { background: var(--oro); color: var(--noche); }
 
     <!-- Print header -->
     <div class="print-header" style="display:none">
-      <img src="assets/logos/BDA-Lockup-v1g.svg" alt="El Botín del Alicanto">
-      <div class="print-header-right">Brand Kit · Release 1 · Noviembre 2026<br>botin.cl · contacto@botin.cl</div>
+      <img src="assets/logos/BDA-Lockup-v2b.svg" alt="El Botín del Alicanto">
+      <div class="print-header-right">Brand Kit · Release 2 · Diciembre 2026<br>botin.cl · contacto@botin.cl</div>
     </div>
 
     <!-- HERO -->
     <div class="hero-section" id="identidad">
       <img class="hero-art" src="assets/character/web/pose-vuelo.webp" alt="El alicanto volando">
       <div class="hero-text">
-        <div class="hero-eyebrow">Brand Kit · Release 1</div>
+        <div class="hero-eyebrow">Brand Kit · Release 2</div>
         <h1>El <span>Botín</span><br>del Alicanto</h1>
         <!-- PROPUESTA: bajada copiada del patrón de Sagner -->
         <p>Guía de identidad visual y comunicación. Referencia para el uso correcto de todos los elementos de marca.</p>
         <div class="hero-meta">
           <div class="hero-meta-item">
             <div class="hero-meta-label">Versión</div>
-            <div class="hero-meta-value">Release 1 · Noviembre 2026</div>
+            <div class="hero-meta-value">Release 2 · Diciembre 2026</div>
           </div>
           <div class="hero-meta-item">
             <div class="hero-meta-label">Rubro</div>
@@ -545,11 +555,11 @@ a.format-badge:hover { background: var(--oro); color: var(--noche); }
       <div class="color-grid">
         <div class="swatch" onclick="copyHex('#B9C2D2')">
           <div class="swatch-color" style="background:#B9C2D2"><div class="swatch-copy-hint dark"><i class="ph ph-copy"></i> Copiar</div></div>
-          <div class="swatch-info"><div class="swatch-name">Plata</div><div class="swatch-hex">#B9C2D2</div><div class="swatch-use">"DEL ALICANTO", texto secundario, líneas</div></div>
+          <div class="swatch-info"><div class="swatch-name">Plata</div><div class="swatch-hex">#B9C2D2</div><div class="swatch-use">Texto secundario, líneas</div></div>
         </div>
         <div class="swatch" onclick="copyHex('#F3F1EA')">
           <div class="swatch-color" style="background:#F3F1EA"><div class="swatch-copy-hint dark"><i class="ph ph-copy"></i> Copiar</div></div>
-          <div class="swatch-info"><div class="swatch-name">Blanco hueso</div><div class="swatch-hex">#F3F1EA</div><div class="swatch-use">Texto sobre oscuro; fondo de piezas claras</div></div>
+          <div class="swatch-info"><div class="swatch-name">Blanco hueso</div><div class="swatch-hex">#F3F1EA</div><div class="swatch-use">"DEL ALICANTO", texto sobre oscuro; fondo de piezas claras</div></div>
         </div>
         <div class="swatch" onclick="copyHex('#B4BCD0')">
           <div class="swatch-color" style="background:#B4BCD0"><div class="swatch-copy-hint dark"><i class="ph ph-copy"></i> Copiar</div></div>
@@ -585,53 +595,59 @@ a.format-badge:hover { background: var(--oro); color: var(--noche); }
       <div class="section-header">
         <div class="section-number">03 · Identidad</div>
         <h2 class="section-title">Tipografía</h2>
-        <p class="section-desc">Dos familias libres (SIL Open Font License). Chakra Petch para titulares y códigos, Bai Jamjuree para todo el texto corrido.</p>
+        <p class="section-desc">Dos familias libres (SIL Open Font License). Saira para titulares y campañas; Rubik para textos, botones y precios.</p>
       </div>
 
       <div class="font-card">
-        <div class="font-card-name" style="font-size:1.875rem">Chakra Petch</div>
-        <div class="font-card-role">Titulares, números, códigos de veta, etiquetas, botones</div>
-        <div class="font-card-sample" style="font-family:var(--font-heading); font-size:1.25rem; font-weight:600; color:var(--oro); text-transform:uppercase">V07 · Sigue el rastro.</div>
+        <div class="font-card-name" style="font-size:1.875rem; font-weight:800">Saira</div>
+        <div class="font-card-role">Titulares, campañas, códigos de veta, etiquetas</div>
+        <div class="font-card-sample" style="font-family:var(--font-heading); font-size:1.5rem; font-weight:800; color:var(--oro); text-transform:uppercase">Sigue el rastro.</div>
         <div class="font-weights">
+          <div class="font-weight-chip"><strong style="font-family:var(--font-heading); font-weight:900">Black 900</strong></div>
+          <div class="font-weight-chip"><strong style="font-family:var(--font-heading); font-weight:800">ExtraBold 800</strong></div>
           <div class="font-weight-chip"><strong style="font-family:var(--font-heading); font-weight:700">Bold 700</strong></div>
           <div class="font-weight-chip"><strong style="font-family:var(--font-heading); font-weight:600">SemiBold 600</strong></div>
-          <div class="font-weight-chip"><strong style="font-family:var(--font-heading); font-weight:500">Medium 500</strong></div>
-          <div class="font-weight-chip">Mayúsculas para etiquetas y códigos cortos</div>
+          <div class="font-weight-chip">Titulares principales en mayúsculas</div>
         </div>
       </div>
 
       <div class="font-card" style="margin-top:12px">
-        <div class="font-card-name" style="font-family:var(--font-body); font-size:1.5rem; font-weight:600">Bai Jamjuree</div>
-        <div class="font-card-role">Todo el texto corrido</div>
+        <div class="font-card-name" style="font-family:var(--font-body); font-size:1.5rem; font-weight:600">Rubik</div>
+        <div class="font-card-role">Texto corrido, menús, botones, precios y números</div>
         <div class="font-card-sample">La gracia es encontrar la máquina, ver qué tiene esta semana y abrir la cápsula. La sorpresa vive dentro de la cápsula, nunca en la interfaz.</div>
+        <div class="font-card-sample" style="font-size:1.75rem; font-weight:600; color:var(--oro-vivo); margin-top:10px">$39.990</div>
         <div class="font-weights">
-          <div class="font-weight-chip"><strong style="font-weight:600">SemiBold 600</strong></div>
-          <div class="font-weight-chip"><strong style="font-weight:500">Medium 500</strong></div>
-          <div class="font-weight-chip"><strong style="font-weight:400">Regular 400</strong></div>
+          <div class="font-weight-chip"><strong style="font-family:var(--font-body); font-weight:600">SemiBold 600</strong></div>
+          <div class="font-weight-chip"><strong style="font-family:var(--font-body); font-weight:500">Medium 500</strong></div>
+          <div class="font-weight-chip"><strong style="font-family:var(--font-body); font-weight:400">Regular 400</strong></div>
         </div>
       </div>
 
-      <!-- PROPUESTA: escala de tamaños (los pesos y roles vienen del Kit; los tamaños no) -->
+      <!-- PROPUESTA: escala de tamaños -->
       <div style="margin-top:28px">
         <div class="type-specimen">
-          <div class="type-sample-text" style="font-family:var(--font-heading); font-size:3rem; font-weight:700; line-height:1.04; color:var(--oro); text-transform:uppercase">Tesoros que se cazan</div>
-          <div class="type-meta-block"><div class="type-family">Chakra Petch Bold</div><div class="type-specs">3rem / 48px<br>weight: 700<br>uppercase</div></div>
+          <div class="type-sample-text" style="font-family:var(--font-heading); font-size:3rem; font-weight:900; line-height:1.04; color:var(--oro); text-transform:uppercase">Tesoros que se cazan</div>
+          <div class="type-meta-block"><div class="type-family">Saira Black</div><div class="type-specs">Campañas<br>3rem / 48px<br>uppercase</div></div>
         </div>
         <div class="type-specimen">
-          <div class="type-sample-text" style="font-family:var(--font-heading); font-size:2rem; font-weight:700; line-height:1.15">Encabezado H1</div>
-          <div class="type-meta-block"><div class="type-family">Chakra Petch Bold</div><div class="type-specs">2rem / 32px<br>weight: 700</div></div>
+          <div class="type-sample-text" style="font-family:var(--font-heading); font-size:2.25rem; font-weight:800; line-height:1.08; text-transform:uppercase">Encabezado H1</div>
+          <div class="type-meta-block"><div class="type-family">Saira ExtraBold</div><div class="type-specs">2.25rem / 36px<br>uppercase</div></div>
         </div>
         <div class="type-specimen">
-          <div class="type-sample-text" style="font-family:var(--font-heading); font-size:1.375rem; font-weight:600">Subtítulo H2</div>
-          <div class="type-meta-block"><div class="type-family">Chakra Petch SemiBold</div><div class="type-specs">1.375rem / 22px<br>weight: 600</div></div>
+          <div class="type-sample-text" style="font-family:var(--font-heading); font-size:1.375rem; font-weight:700">Subtítulo H2</div>
+          <div class="type-meta-block"><div class="type-family">Saira Bold</div><div class="type-specs">1.375rem / 22px</div></div>
         </div>
         <div class="type-specimen">
           <div class="type-sample-text" style="font-family:var(--font-body); font-size:1rem; font-weight:400; line-height:1.65; max-width:500px">Texto de cuerpo. Cada máquina es una veta. El alicanto vuela de veta en veta dejando tesoro, y el rastro siempre apunta a una máquina.</div>
-          <div class="type-meta-block"><div class="type-family">Bai Jamjuree Regular</div><div class="type-specs">1rem / 16px<br>weight: 400<br>lh: 1.65</div></div>
+          <div class="type-meta-block"><div class="type-family">Rubik Regular</div><div class="type-specs">1rem / 16px<br>lh: 1.65</div></div>
         </div>
         <div class="type-specimen">
-          <div class="type-sample-text" style="font-family:var(--font-heading); font-size:0.8125rem; font-weight:600; letter-spacing:0.08em; text-transform:uppercase">Busca tu botín</div>
-          <div class="type-meta-block"><div class="type-family">Chakra Petch SemiBold</div><div class="type-specs">0.8125rem / 13px<br>weight: 600<br>UPPERCASE ls: 0.08em</div></div>
+          <div class="type-sample-text" style="font-family:var(--font-body); font-size:1.5rem; font-weight:600; color:var(--oro-vivo)">$39.990</div>
+          <div class="type-meta-block"><div class="type-family">Rubik SemiBold</div><div class="type-specs">Precio<br>1.5rem / 24px</div></div>
+        </div>
+        <div class="type-specimen">
+          <div class="type-sample-text" style="font-family:var(--font-body); font-size:1rem; font-weight:500">Busca tu botín</div>
+          <div class="type-meta-block"><div class="type-family">Rubik Medium</div><div class="type-specs">Botón<br>1rem / 16px</div></div>
         </div>
       </div>
 
@@ -649,22 +665,22 @@ a.format-badge:hover { background: var(--oro); color: var(--noche); }
       <div class="section-header">
         <div class="section-number">04 · Elementos</div>
         <h2 class="section-title">Logotipos</h2>
-        <p class="section-desc">Logo pack release 1 (noviembre 2026). Todos los vectores están en curvas, sin texto vivo. Clic en el formato para descargar.</p>
+        <p class="section-desc">Logo pack release 2 (diciembre 2026). Todos los vectores están en curvas, sin texto vivo. Clic en el formato para descargar.</p>
       </div>
 
       <div class="color-group-title" style="border:none; margin-top:0">Lockup</div>
       <div class="logo-grid" style="margin-bottom:20px">
         <div class="logo-card" style="grid-column:1 / -1">
           <div class="logo-canvas" style="background:#192648; min-height:220px">
-            <img src="assets/logos/BDA-Lockup-v1g.svg" alt="Lockup El Botín del Alicanto" style="max-height:120px">
+            <img src="assets/logos/BDA-Lockup-v2b.svg" alt="Lockup El Botín del Alicanto" style="max-height:120px">
           </div>
           <div class="logo-card-info">
             <div class="logo-card-name">Lockup principal</div>
             <div class="logo-card-use">Isotipo + BOTÍN + DEL ALICANTO. Solo sobre fondos oscuros. Todavía no hay versión para fondo claro.</div>
             <div class="logo-card-formats">
-              <a class="format-badge" href="assets/logos/BDA-Lockup-v1g.svg" download><i class="ph-bold ph-download-simple"></i>SVG</a>
-              <a class="format-badge" href="assets/logos/BDA-Lockup-v1g.png" download><i class="ph-bold ph-download-simple"></i>PNG transparente</a>
-              <a class="format-badge" href="assets/logos/BDA-Lockup-Noche-v1g.png" download><i class="ph-bold ph-download-simple"></i>PNG sobre Noche</a>
+              <a class="format-badge" href="assets/logos/BDA-Lockup-v2b.svg" download><i class="ph-bold ph-download-simple"></i>SVG</a>
+              <a class="format-badge" href="assets/logos/BDA-Lockup-v2b.png" download><i class="ph-bold ph-download-simple"></i>PNG transparente</a>
+              <a class="format-badge" href="assets/logos/BDA-Lockup-Noche-v2b.png" download><i class="ph-bold ph-download-simple"></i>PNG sobre Noche</a>
             </div>
           </div>
         </div>
@@ -674,27 +690,42 @@ a.format-badge:hover { background: var(--oro); color: var(--noche); }
       <div class="logo-grid" style="margin-bottom:32px">
         <div class="logo-card">
           <div class="logo-canvas" style="background:#192648">
-            <img src="assets/logos/BDA-Iso-v1g.svg" alt="Isotipo a color">
+            <img src="assets/logos/BDA-Iso-v2b.svg" alt="Isotipo a color">
           </div>
           <div class="logo-card-info">
             <div class="logo-card-name">Isotipo a color</div>
-            <div class="logo-card-use">Maestro. Para fondos oscuros o claros, y solo en espacios chicos: avatar, favicon, sello de máquina, esquina de página.</div>
+            <div class="logo-card-use">Maestro, con el bolso mensajero abierto. Para fondos oscuros o claros, sobre 64 px de alto: avatar, sello de máquina, esquina de página.</div>
             <div class="logo-card-formats">
-              <a class="format-badge" href="assets/logos/BDA-Iso-v1g.svg" download><i class="ph-bold ph-download-simple"></i>SVG</a>
-              <a class="format-badge" href="assets/logos/BDA-Iso-v1g.png" download><i class="ph-bold ph-download-simple"></i>PNG</a>
+              <a class="format-badge" href="assets/logos/BDA-Iso-v2b.svg" download><i class="ph-bold ph-download-simple"></i>SVG</a>
+              <a class="format-badge" href="assets/logos/BDA-Iso-v2b.png" download><i class="ph-bold ph-download-simple"></i>PNG</a>
+            </div>
+          </div>
+        </div>
+        <div class="logo-card">
+          <div class="logo-canvas" style="background:#192648; gap:22px; align-items:flex-end">
+            <img src="assets/logos/BDA-Iso-Small-v2b.svg" alt="Isotipo chico, 64 px" style="height:64px">
+            <img src="assets/logos/BDA-Iso-Small-v2b.svg" alt="Isotipo chico, 40 px" style="height:40px">
+            <img src="assets/logos/BDA-Iso-Small-v2b.svg" alt="Isotipo chico, 24 px" style="height:24px">
+          </div>
+          <div class="logo-card-info">
+            <div class="logo-card-name">Isotipo chico</div>
+            <div class="logo-card-use">Una pepita y sin solapa. Para 64 px de alto o menos: favicon, ícono de app, avatar chico.</div>
+            <div class="logo-card-formats">
+              <a class="format-badge" href="assets/logos/BDA-Iso-Small-v2b.svg" download><i class="ph-bold ph-download-simple"></i>SVG</a>
+              <a class="format-badge" href="assets/logos/BDA-Iso-Small-v2b.png" download><i class="ph-bold ph-download-simple"></i>PNG</a>
             </div>
           </div>
         </div>
         <div class="logo-card">
           <div class="logo-canvas" style="background:#F3F1EA">
-            <img src="assets/logos/BDA-Iso-Mono-v1g.svg" alt="Isotipo a una tinta">
+            <img src="assets/logos/BDA-Iso-Mono-v2b.svg" alt="Isotipo a una tinta">
           </div>
           <div class="logo-card-info">
             <div class="logo-card-name">Isotipo a una tinta</div>
             <div class="logo-card-use">Noche #192648, ojos y pico calados. Para fondos claros e impresión a un color.</div>
             <div class="logo-card-formats">
-              <a class="format-badge" href="assets/logos/BDA-Iso-Mono-v1g.svg" download><i class="ph-bold ph-download-simple"></i>SVG</a>
-              <a class="format-badge" href="assets/logos/BDA-Iso-Mono-v1g.png" download><i class="ph-bold ph-download-simple"></i>PNG</a>
+              <a class="format-badge" href="assets/logos/BDA-Iso-Mono-v2b.svg" download><i class="ph-bold ph-download-simple"></i>SVG</a>
+              <a class="format-badge" href="assets/logos/BDA-Iso-Mono-v2b.png" download><i class="ph-bold ph-download-simple"></i>PNG</a>
             </div>
           </div>
         </div>
@@ -710,7 +741,8 @@ a.format-badge:hover { background: var(--oro); color: var(--noche); }
           <li><i class="ph-bold ph-x no"></i>Nunca usar el logotipo BOTÍN sin el pájaro.</li>
           <li><i class="ph-bold ph-x no"></i>Nunca redibujar, recolorear, estirar, rotar, contornear ni agregar efectos al logo.</li>
           <li><i class="ph-bold ph-x no"></i>Nunca rearmar el lockup con texto vivo.</li>
-          <li><i class="ph-bold ph-x no"></i>No usar el logo heráldico de agosto 2026 ni versiones anteriores del isotipo.</li>
+          <li><i class="ph-bold ph-x no"></i>No usar el logo heráldico de agosto 2026 ni versiones anteriores del isotipo, incluida la del release 1, sin bolso.</li>
+          <li><i class="ph-bold ph-x no"></i>BOTÍN es un dibujo propio: nunca escribirlo en Saira ni en otra letra.</li>
         </ul>
       </div>
     </section>
@@ -754,8 +786,19 @@ a.format-badge:hover { background: var(--oro); color: var(--noche); }
           <li><i class="ph-bold ph-check"></i>Usar las poses existentes tal como están.</li>
           <li><i class="ph-bold ph-check"></i>Si se necesita una ilustración nueva, se describe desde estos rasgos y la ficha maestra, y se presenta como borrador para aprobación.</li>
           <li><i class="ph-bold ph-x no"></i>Nunca voltear horizontalmente una pose: el bolso queda en el lado equivocado.</li>
-          <li><i class="ph-bold ph-x no"></i>Nunca recolorear, cortar por la cresta ni agregar accesorios.</li>
-          <li><i class="ph-bold ph-x no"></i>Nunca mezclar personajes ni logos de terceros.</li>
+          <li><i class="ph-bold ph-x no"></i>Nunca recolorear, cortar por la cresta ni pegar accesorios sobre una pose existente.</li>
+          <li><i class="ph-bold ph-x no"></i>Nunca comparte escena con personajes ni logos de terceros.</li>
+        </ul>
+      </div>
+
+      <div class="logo-rules">
+        <div class="logo-rules-title"><i class="ph-bold ph-mask-happy"></i> Disfraces y arte de otras marcas</div>
+        <ul>
+          <li><i class="ph-bold ph-check"></i><span><strong>El arte oficial es protagonista en la tienda y en las campañas de producto.</strong> Botín es el marco y el mensajero.</span></li>
+          <li><i class="ph-bold ph-check"></i>El alicanto puede disfrazarse según la temática, con trajes propios: un mago con sombrero y túnica, un explorador con gorra y mochila.</li>
+          <li><i class="ph-bold ph-check"></i>Disfrazado o no, siempre conserva su penacho, su bolso y sus colores. Cada disfraz es una ilustración nueva y aprobada.</li>
+          <li><i class="ph-bold ph-x no"></i>El arte de terceros nunca tapa ni modifica el logo ni al alicanto.</li>
+          <li><i class="ph-bold ph-x no"></i>Ningún disfraz lleva elementos reconocibles de otras marcas: trajes, objetos, símbolos ni logos.</li>
         </ul>
       </div>
     </section>
@@ -766,7 +809,7 @@ a.format-badge:hover { background: var(--oro); color: var(--noche); }
       <div class="section-header">
         <div class="section-number">06 · Elementos</div>
         <h2 class="section-title">Formas y sistema</h2>
-        <p class="section-desc">La estructura es angular (mina, metro, información); el personaje es redondo (juego, calidez). Ese contraste es la marca.</p>
+        <p class="section-desc">La estructura es angular (mina, metro, información); el personaje es redondo (juego, calidez). Se encuentran en las esquinas suavizadas: el corte se queda, el filo no.</p>
       </div>
 
       <div class="component-block">
@@ -786,7 +829,7 @@ a.format-badge:hover { background: var(--oro); color: var(--noche); }
           <span class="veta-code">V07</span>
           <span class="veta-code outline">V07</span>
         </div>
-        <p class="comp-text" style="margin-top:16px">Cada máquina tiene un código corto, como una estación de metro, en Chakra Petch. Los lugares y códigos de ejemplo se marcan como ejemplo mientras no existan los reales.</p>
+        <p class="comp-text" style="margin-top:16px">Cada máquina tiene un código corto, como una estación de metro, en Saira. Los lugares y códigos de ejemplo se marcan como ejemplo mientras no existan los reales.</p>
         <div class="demo-note">V07 es un código de ejemplo.</div>
       </div>
 
@@ -819,7 +862,7 @@ a.format-badge:hover { background: var(--oro); color: var(--noche); }
         </div>
         <div class="font-card" style="border-left-color:var(--plata)">
           <div class="font-card-name" style="font-size:1rem">Lo que no hacemos</div>
-          <div class="font-card-sample">No prometer lo que tiene una máquina si no se conoce el stock. El misterio es cuál te toca, no si vale la pena ir. Las marcas de producto (Pokémon, Magic, Pop Mart) se nombran como lo que se vende, pero sus logos y personajes nunca son parte de la gráfica de Botín.</div>
+          <div class="font-card-sample">No prometer lo que tiene una máquina si no se conoce el stock. El misterio es cuál te toca, no si vale la pena ir.</div>
         </div>
       </div>
 
@@ -858,10 +901,57 @@ a.format-badge:hover { background: var(--oro); color: var(--noche); }
     </section>
 
 
-    <!-- 08 DESCARGAS -->
+    <!-- 08 CORREO. Tabla con estilos en línea, Arial y logo PNG alojado acá. El PNG mantiene su nombre: al reemplazarlo se actualiza en las firmas instaladas. PROPUESTA: textos de reglas -->
+    <section class="section" id="correo">
+      <div class="section-header">
+        <div class="section-number">08 · Comunicación</div>
+        <h2 class="section-title">Correo</h2>
+        <p class="section-desc">La firma de correo, lista para pegar en Gmail. Va en Arial porque los programas de correo no cargan las fuentes de marca, y los rombos hacen de viñetas.</p>
+      </div>
+
+      <div class="color-group-title" style="border:none; margin-top:0">Firma</div>
+      <div class="sig-card">
+        <div id="sig">
+<table cellpadding="0" cellspacing="0" border="0" role="presentation" style="border-collapse:collapse;font-family:Arial,Helvetica,sans-serif;color:#192648;">
+  <tr>
+    <td valign="middle" style="padding:0 20px 0 0;vertical-align:middle;"><a href="https://botin.cl" style="text-decoration:none;"><img src="https://evo.cl/clientes/botin/brand-kit/assets/logos/BDA-Lockup-Email.png" width="190" height="88" alt="El Botín del Alicanto" style="display:block;width:190px;max-width:none;height:88px;border:0;outline:none;"></a></td>
+    <td valign="middle" style="padding:0;vertical-align:middle;">
+      <div style="font-family:Arial,Helvetica,sans-serif;font-size:16px;line-height:20px;font-weight:bold;color:#192648;">Francisco del Álamo</div>
+      <div style="font-family:Arial,Helvetica,sans-serif;font-size:13px;line-height:18px;color:#59627A;padding:0 0 7px 0;">Gerente Comercial</div>
+      <div style="font-family:Arial,Helvetica,sans-serif;font-size:13px;line-height:20px;color:#192648;"><span style="color:#C98A2B;">&#9670;</span>&nbsp;&nbsp;<a href="https://botin.cl" style="color:#192648;text-decoration:none;">botin.cl</a>&nbsp;&nbsp;&nbsp;<span style="color:#C98A2B;">&#9670;</span>&nbsp;&nbsp;<a href="https://www.instagram.com/botin.cl/" style="color:#192648;text-decoration:none;">@botin.cl</a></div>
+      <div style="font-family:Arial,Helvetica,sans-serif;font-size:11px;line-height:16px;color:#59627A;padding:5px 0 0 0;">Botín del Alicanto SpA · Chile</div>
+    </td>
+  </tr>
+</table>
+        </div>
+      </div>
+      <button type="button" class="btn-download accent sig-btn" onclick="copySignature()"><i class="ph-bold ph-copy"></i>Copiar firma</button>
+
+      <div class="color-group-title">Instalarla en Gmail</div>
+      <ol class="sig-steps">
+        <li>En Gmail, abre el engranaje y elige <strong>Ver toda la configuración</strong>.</li>
+        <li>En <strong>General</strong>, baja hasta <strong>Firma</strong> y haz clic en <strong>Crear</strong>.</li>
+        <li>Pega la firma en el cuadro de texto (Ctrl+V), reemplazando la anterior.</li>
+        <li>En <strong>Valores predeterminados de firma</strong>, elígela para mensajes nuevos y respuestas.</li>
+        <li>Al final de la página, <strong>Guardar cambios</strong>.</li>
+      </ol>
+
+      <div class="logo-rules">
+        <div class="logo-rules-title"><i class="ph-bold ph-info"></i> Reglas en correo</div>
+        <ul>
+          <li><i class="ph-bold ph-check"></i>Para otra persona del equipo: pegar la firma y cambiar nombre y cargo directo en Gmail.</li>
+          <li><i class="ph-bold ph-check"></i>El logo va siempre sobre su placa Noche, a la izquierda, a 190 px de ancho.</li>
+          <li><i class="ph-bold ph-check"></i><span>La cuenta se escribe completa: <strong>@botin.cl</strong>.</span></li>
+          <li><i class="ph-bold ph-x no"></i>Sin frases, banners ni íconos agregados: la firma se mantiene así de simple.</li>
+        </ul>
+      </div>
+    </section>
+
+
+    <!-- 09 DESCARGAS -->
     <section class="section" id="descargas">
       <div class="section-header">
-        <div class="section-number">08 · Recursos</div>
+        <div class="section-number">09 · Recursos</div>
         <h2 class="section-title">Descargas</h2>
         <!-- PROPUESTA -->
         <p class="section-desc">Archivos listos para usar, en un zip por tipo.</p>
@@ -871,21 +961,21 @@ a.format-badge:hover { background: var(--oro); color: var(--noche); }
         <div class="download-card">
           <div class="download-icon"><i class="ph-bold ph-seal"></i></div>
           <div class="download-title">Logotipos</div>
-          <div class="download-desc">Logo pack release 1: lockup, isotipo a color e isotipo a una tinta, en SVG (en curvas) y PNG.</div>
+          <div class="download-desc">Logo pack release 2: lockup, isotipo a color, isotipo chico e isotipo a una tinta, en SVG (en curvas) y PNG.</div>
           <div class="download-contents">
-            <span class="download-tag">SVG</span><span class="download-tag">PNG</span><span class="download-tag">Release 1</span>
+            <span class="download-tag">SVG</span><span class="download-tag">PNG</span><span class="download-tag">Release 2</span>
           </div>
-          <a class="btn-download accent" href="assets/docs/BDA-Logos-r1.zip" download><i class="ph-bold ph-download-simple"></i>Descargar ZIP</a>
+          <a class="btn-download accent" href="assets/docs/BDA-Logos-r2.zip" download><i class="ph-bold ph-download-simple"></i>Descargar ZIP</a>
         </div>
 
         <div class="download-card">
           <div class="download-icon"><i class="ph-bold ph-text-aa"></i></div>
           <div class="download-title">Tipografías</div>
-          <div class="download-desc">Chakra Petch (500, 600, 700) y Bai Jamjuree (400, 500, 600) en TTF, para instalar en el sistema. Incluye sus licencias OFL.</div>
+          <div class="download-desc">Saira (600, 700, 800, 900) y Rubik (400, 500, 600) en TTF, para instalar en el sistema. Incluye sus licencias OFL.</div>
           <div class="download-contents">
-            <span class="download-tag">TTF</span><span class="download-tag">SIL OFL</span><span class="download-tag">6 archivos</span>
+            <span class="download-tag">TTF</span><span class="download-tag">SIL OFL</span><span class="download-tag">7 archivos</span>
           </div>
-          <a class="btn-download" href="assets/docs/BDA-Fonts.zip" download><i class="ph-bold ph-download-simple"></i>Descargar ZIP</a>
+          <a class="btn-download" href="assets/docs/BDA-Fonts-r2.zip" download><i class="ph-bold ph-download-simple"></i>Descargar ZIP</a>
         </div>
 
         <div class="download-card new">
@@ -894,9 +984,9 @@ a.format-badge:hover { background: var(--oro); color: var(--noche); }
           <!-- PROPUESTA -->
           <div class="download-desc">La versión del kit para asistentes de IA: reglas en texto, logos, fuentes, poses del personaje y tokens CSS en un solo zip. Se carga como skill para que lo que se genere con IA salga con la marca.</div>
           <div class="download-contents">
-            <span class="download-tag">ZIP</span><span class="download-tag">SKILL.md</span><span class="download-tag">v1b</span>
+            <span class="download-tag">ZIP</span><span class="download-tag">SKILL.md</span><span class="download-tag">v2a</span>
           </div>
-          <a class="btn-download" href="assets/docs/BDA-BrandSkill-v1b.zip" download><i class="ph-bold ph-download-simple"></i>Descargar ZIP</a>
+          <a class="btn-download" href="assets/docs/BDA-BrandSkill-v2a.zip" download><i class="ph-bold ph-download-simple"></i>Descargar ZIP</a>
         </div>
       </div>
     </section>
@@ -913,6 +1003,20 @@ function copyHex(hex) {
     t.classList.add('show');
     setTimeout(() => t.classList.remove('show'), 2000);
   });
+}
+
+// Copiar firma (HTML con formato, para Gmail)
+const sigImg = document.querySelector('#sig img'), sigSrc = sigImg.getAttribute('src');
+if (location.protocol === 'file:') sigImg.src = 'assets/logos/BDA-Lockup-Email.png'; // solo para la vista previa local
+function copySignature() {
+  const shown = sigImg.getAttribute('src'); sigImg.setAttribute('src', sigSrc);
+  const r = document.createRange(); r.selectNodeContents(document.getElementById('sig'));
+  const sel = window.getSelection(); sel.removeAllRanges(); sel.addRange(r);
+  let ok = false; try { ok = document.execCommand('copy'); } catch (e) {}
+  sel.removeAllRanges(); sigImg.setAttribute('src', shown);
+  const t = document.getElementById('toast');
+  t.textContent = ok ? 'Firma copiada, pégala en Gmail' : 'Selecciona la firma y copia con Ctrl+C';
+  t.classList.add('show'); setTimeout(() => t.classList.remove('show'), 2500);
 }
 
 // Mobile menu

@@ -914,12 +914,12 @@ a.format-badge:hover { background: var(--oro); color: var(--noche); }
         <div id="sig">
 <table cellpadding="0" cellspacing="0" border="0" role="presentation" style="border-collapse:collapse;font-family:Arial,Helvetica,sans-serif;color:#192648;">
   <tr>
-    <td valign="middle" style="padding:0 20px 0 0;vertical-align:middle;"><a href="https://botin.cl" style="text-decoration:none;"><img src="https://evo.cl/clientes/botin/brand-kit/assets/logos/BDA-Lockup-Email.png" width="190" height="88" alt="El Botín del Alicanto" style="display:block;width:190px;max-width:none;height:88px;border:0;outline:none;"></a></td>
+    <td valign="middle" style="padding:0 18px 0 0;vertical-align:middle;"><a href="https://botin.cl" style="text-decoration:none;"><img src="https://evo.cl/clientes/botin/brand-kit/assets/logos/BDA-Iso-Email.png" width="78" height="84" alt="El Botín del Alicanto" style="display:block;width:78px;max-width:none;height:84px;border:0;outline:none;"></a></td>
     <td valign="middle" style="padding:0;vertical-align:middle;">
-      <div style="font-family:Arial,Helvetica,sans-serif;font-size:16px;line-height:20px;font-weight:bold;color:#192648;">Francisco del Álamo</div>
-      <div style="font-family:Arial,Helvetica,sans-serif;font-size:13px;line-height:18px;color:#59627A;padding:0 0 7px 0;">Gerente Comercial</div>
-      <div style="font-family:Arial,Helvetica,sans-serif;font-size:13px;line-height:20px;color:#192648;"><span style="color:#C98A2B;">&#9670;</span>&nbsp;&nbsp;<a href="https://botin.cl" style="color:#192648;text-decoration:none;">botin.cl</a>&nbsp;&nbsp;&nbsp;<span style="color:#C98A2B;">&#9670;</span>&nbsp;&nbsp;<a href="https://www.instagram.com/botin.cl/" style="color:#192648;text-decoration:none;">@botin.cl</a></div>
-      <div style="font-family:Arial,Helvetica,sans-serif;font-size:11px;line-height:16px;color:#59627A;padding:5px 0 0 0;">Botín del Alicanto SpA · Chile</div>
+      <div style="font-family:Arial,Helvetica,sans-serif;font-size:18px;line-height:23px;font-weight:bold;color:#192648;">Francisco del Álamo</div>
+      <div style="font-family:Arial,Helvetica,sans-serif;font-size:14px;line-height:20px;color:#59627A;padding:0 0 6px 0;">Gerente Comercial</div>
+      <div style="font-family:Arial,Helvetica,sans-serif;font-size:14px;line-height:20px;color:#192648;"><span style="color:#C98A2B;">&#9670;</span>&nbsp;<a href="https://botin.cl" style="color:#192648;text-decoration:none;">botin.cl</a>&nbsp;&nbsp;&nbsp;<span style="color:#C98A2B;">&#9670;</span>&nbsp;<a href="https://www.instagram.com/botin.cl/" style="color:#192648;text-decoration:none;">@botin.cl</a></div>
+      <div style="font-family:Arial,Helvetica,sans-serif;font-size:12px;line-height:18px;color:#59627A;padding:4px 0 0 0;">Botín del Alicanto SpA · Chile</div>
     </td>
   </tr>
 </table>
@@ -940,7 +940,7 @@ a.format-badge:hover { background: var(--oro); color: var(--noche); }
         <div class="logo-rules-title"><i class="ph-bold ph-info"></i> Reglas en correo</div>
         <ul>
           <li><i class="ph-bold ph-check"></i>Para otra persona del equipo: pegar la firma y cambiar nombre y cargo directo en Gmail.</li>
-          <li><i class="ph-bold ph-check"></i>El logo va siempre sobre su placa Noche, a la izquierda, a 190 px de ancho.</li>
+          <li><i class="ph-bold ph-check"></i>El isotipo va solo, sin placa ni fondo, a la izquierda y a 78 px de ancho.</li>
           <li><i class="ph-bold ph-check"></i><span>La cuenta se escribe completa: <strong>@botin.cl</strong>.</span></li>
           <li><i class="ph-bold ph-x no"></i>Sin frases, banners ni íconos agregados: la firma se mantiene así de simple.</li>
         </ul>
@@ -1007,7 +1007,7 @@ function copyHex(hex) {
 
 // Copiar firma (HTML con formato, para Gmail)
 const sigImg = document.querySelector('#sig img'), sigSrc = sigImg.getAttribute('src');
-if (location.protocol === 'file:') sigImg.src = 'assets/logos/BDA-Lockup-Email.png'; // solo para la vista previa local
+if (location.protocol === 'file:') sigImg.src = 'assets/logos/BDA-Iso-Email.png'; // solo para la vista previa local
 function copySignature() {
   const shown = sigImg.getAttribute('src'); sigImg.setAttribute('src', sigSrc);
   const r = document.createRange(); r.selectNodeContents(document.getElementById('sig'));

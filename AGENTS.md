@@ -102,6 +102,11 @@ Estado verificado al 16-09-2026:
 Antes de agregar una fuente nueva, probarla contra códigos reales y anotar el
 resultado acá.
 
+### Versiones
+
+La versión del sitio vive en `package.json` y aparece en el pie. Al publicar un
+cambio que se nota, subirla y anotarlo según `CHANGELOG.md`.
+
 ### Build
 
 `npm run build`. El sandbox de Cowork no puede correr `npm install` de forma

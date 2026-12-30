@@ -429,6 +429,7 @@
     .slide-controls {
       padding: 0.625rem 1rem;
       display: flex;
+      flex-wrap: wrap;
       align-items: center;
       gap: 0.75rem;
       background: var(--light);
@@ -457,6 +458,8 @@
       color: var(--text-3);
       flex-shrink: 0;
     }
+    /* Barra con nombre en vez de contador: el nombre cede espacio al link */
+    .slide-counter:first-child { flex: 1 1 0; }
     .slide-open-new {
       margin-left: auto;
       font-family: 'IBM Plex Mono', monospace;

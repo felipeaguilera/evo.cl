@@ -2,6 +2,17 @@
 import Base from '../layouts/Base.astro';
 import Nav from '../components/Nav.astro';
 import Footer from '../components/Footer.astro';
+import T from '../components/T.astro';
+import Mark from '../components/Mark.astro';
+import { systems } from '../data/systems';
+import '../styles/systems.css';
+
+const services = [
+  { name: { es: 'Identidad de marca', en: 'Brand identity' }, text: { es: '<strong>Logo, kit de marca, paleta, tipografía y guía de uso</strong>, pensados para que cualquier persona del equipo pueda aplicarlos sin llamar a un diseñador.', en: '<strong>Logo, brand kit, palette, typography, and usage guide</strong>, made so anyone on the team can apply them without calling a designer.' } },
+  { name: { es: 'Presencia digital', en: 'Digital presence' }, text: { es: '<strong>Sitios web, landing pages y tiendas online</strong> construidos para convertir: que quien llega entienda qué haces, confíe y tome acción.', en: '<strong>Websites, landing pages, and online stores</strong> built to convert: visitors understand what you do, trust you, and take action.' } },
+  { name: { es: 'Comunicación técnica y comercial', en: 'Technical & sales communication' }, text: { es: '<strong>Fichas de producto, presentaciones, propuestas y catálogos</strong>: documentos que funcionan sin explicación adicional ante clientes, licitaciones o distribuidores.', en: '<strong>Product sheets, presentations, proposals, and catalogs</strong>: documents that work without additional explanation for clients, tenders, or distributors.' } },
+  { name: { es: 'Consultoría y sistemas digitales', en: 'Digital consulting & systems' }, text: { es: '<strong>Diagnóstico, herramientas digitales y automatización de flujos</strong>. EVO entra con preguntas y sale con un sistema que el equipo puede operar solo.', en: '<strong>Diagnosis, digital tools, and workflow automation</strong>. EVO comes in with questions and leaves with a system the team can run on its own.' } },
+];
 ---
 <Base>
 
@@ -18,9 +29,9 @@ import Footer from '../components/Footer.astro';
       </h1>
       <p class="hero-copy" data-es="EVO construye la marca, el sitio web y los materiales que tu empresa necesita para ganar la confianza de sus clientes antes de la primera reunión." data-en="EVO builds the brand, the website, and the materials your business needs to earn your clients' trust before the first meeting.">EVO construye la marca, el sitio web y los materiales que tu empresa necesita para ganar la confianza de sus clientes antes de la primera reunión.</p>
       <div class="hero-actions">
-        <a href="#contacto" class="btn btn-primary">
+        <a href="#sistemas" class="btn btn-primary">
           <i class="ph ph-arrow-down" aria-hidden="true"></i>
-          <span data-es="Contacto" data-en="Contact">Contacto</span>
+          <span data-es="Ver sistemas" data-en="See systems">Ver sistemas</span>
         </a>
         <a href="https://wa.me/56982393697?text=Hola%20Felipe%2C%20te%20escribo%20desde%20evo.cl" class="btn btn-outline" target="_blank" rel="noopener">
           <i class="ph ph-whatsapp-logo" aria-hidden="true"></i>
@@ -28,107 +39,39 @@ import Footer from '../components/Footer.astro';
         </a>
       </div>
     </div>
+    <Mark name="signal" class="hero-signal" />
   </section>
 
-  <!-- QUÉ ES EVO -->
-  <section class="about section-py">
+  <!-- SISTEMAS -->
+  <section class="section-py" id="sistemas">
     <div class="wrap">
-      <div class="about-inner">
-        <div>
-          <p class="label" data-es="Qué es EVO Communication Lab" data-en="What is EVO Communication Lab">Qué es EVO Communication Lab</p>
-          <h2 class="about-heading">
-            <span data-es="Estrategia<br>digital que<br>" data-en="Digital strategy<br>that<br>">Estrategia<br>digital que<br></span><span class="accent" data-es="se queda." data-en="lasts.">se queda.</span>
-          </h2>
-        </div>
-        <div>
-          <p class="p-lead" data-es="EVO Communication Lab trabaja con empresas que tienen un producto o servicio sólido, y necesitan comunicarlo a la altura de lo que ofrecen." data-en="EVO Communication Lab works with businesses that have a strong product or service, and need to communicate it at the level of what they actually offer.">EVO Communication Lab trabaja con empresas que tienen un producto o servicio sólido, y necesitan comunicarlo a la altura de lo que ofrecen.</p>
-          <p class="p-body" data-es="EVO diseña identidades de marca, construye presencia digital y produce los materiales con los que un negocio se presenta ante clientes, socios y compradores. Todo lo que entrega es <strong>concreto, documentado, y puede operar sin depender de EVO</strong>." data-en="EVO designs brand identities, builds digital presence, and produces the materials a business uses to present itself to clients, partners, and buyers. Everything it delivers is <strong>concrete, documented, and able to run without depending on EVO</strong>.">EVO diseña identidades de marca, construye presencia digital y produce los materiales con los que un negocio se presenta ante clientes, socios y compradores. Todo lo que entrega es <strong>concreto, documentado, y puede operar sin depender de EVO</strong>.</p>
-          <p class="p-body" data-es="Hoy EVO trabaja con proveedores de la gran minería chilena en sistemas de marca, fichas técnicas y materiales de venta. El alcance lo define el negocio: EVO entra con preguntas y sale con un <strong>entregable documentado y transferible</strong>." data-en="Today EVO works with suppliers to Chile's mining industry on brand systems, technical sheets, and sales materials. Scope is defined by the business: EVO comes in with questions and leaves with a <strong>documented, transferable deliverable</strong>.">Hoy EVO trabaja con proveedores de la gran minería chilena en sistemas de marca, fichas técnicas y materiales de venta. El alcance lo define el negocio: EVO entra con preguntas y sale con un <strong>entregable documentado y transferible</strong>.</p>
-        </div>
+      <div class="section-header">
+        <T as="p" class="label" es="Sistemas" en="Systems" />
+        <T as="h2" class="section-title" es="Sistemas para<br>comunicar claro." en="Systems for<br>clear communication." />
+      </div>
+      <div class="systems-grid">
+        {systems.map((x) => (
+          <a class="system-card" href={`/sistemas/${x.slug}/`}>
+            <Mark name={x.slug} />
+            <div class="system-card-top"><T as="h3" class="system-name" es={x.name.es} en={x.name.en} /><i class="ph ph-arrow-right" aria-hidden="true"></i></div>
+            <T as="p" class="p-body" es={x.line.es} en={x.line.en} />
+          </a>
+        ))}
       </div>
     </div>
   </section>
 
   <!-- SERVICIOS -->
-  <section class="services section-py" id="servicios">
+  <section class="about section-py" id="servicios">
     <div class="wrap">
       <div class="section-header">
-        <p class="label" data-es="Servicios" data-en="Services">Servicios</p>
-        <h2 class="section-title" data-es="De la estrategia<br>al entregable." data-en="From strategy<br>to delivery.">De la estrategia<br>al entregable.</h2>
+        <T as="p" class="label" es="Servicios" en="Services" />
+        <T as="h2" class="section-title" es="De la estrategia<br>al entregable." en="From strategy<br>to delivery." />
       </div>
-      <div class="services-grid">
-        <div class="service-card">
-          <div class="service-top">
-            <span class="service-num">01</span>
-            <i class="ph ph-palette service-icon" aria-hidden="true"></i>
-          </div>
-          <div class="service-name" data-es="Identidad de marca" data-en="Brand identity">Identidad de marca</div>
-          <p class="p-body" data-es="<strong>Logo, kit de marca, paleta, tipografía y guía de uso</strong>, pensados para que cualquier persona del equipo pueda aplicarlos sin llamar a un diseñador." data-en="<strong>Logo, brand kit, palette, typography, and usage guide</strong>, made so anyone on the team can apply them without calling a designer."><strong>Logo, kit de marca, paleta, tipografía y guía de uso</strong>, pensados para que cualquier persona del equipo pueda aplicarlos sin llamar a un diseñador.</p>
-        </div>
-        <div class="service-card">
-          <div class="service-top">
-            <span class="service-num">02</span>
-            <i class="ph ph-globe-simple service-icon" aria-hidden="true"></i>
-          </div>
-          <div class="service-name" data-es="Presencia digital" data-en="Digital presence">Presencia digital</div>
-          <p class="p-body" data-es="<strong>Sitios web, landing pages y tiendas online</strong> construidos para convertir: que quien llega entienda qué haces, confíe y tome acción." data-en="<strong>Websites, landing pages, and online stores</strong> built to convert: visitors understand what you do, trust you, and take action."><strong>Sitios web, landing pages y tiendas online</strong> construidos para convertir: que quien llega entienda qué haces, confíe y tome acción.</p>
-        </div>
-        <div class="service-card">
-          <div class="service-top">
-            <span class="service-num">03</span>
-            <i class="ph ph-presentation-chart service-icon" aria-hidden="true"></i>
-          </div>
-          <div class="service-name" data-es="Comunicación técnica y comercial" data-en="Technical & sales communication">Comunicación técnica y comercial</div>
-          <p class="p-body" data-es="<strong>Fichas de producto, presentaciones, propuestas y catálogos</strong>: documentos que funcionan sin explicación adicional ante clientes, licitaciones o distribuidores." data-en="<strong>Product sheets, presentations, proposals, and catalogs</strong>: documents that work without additional explanation for clients, tenders, or distributors."><strong>Fichas de producto, presentaciones, propuestas y catálogos</strong>: documentos que funcionan sin explicación adicional ante clientes, licitaciones o distribuidores.</p>
-        </div>
-        <div class="service-card">
-          <div class="service-top">
-            <span class="service-num">04</span>
-            <i class="ph ph-cpu service-icon" aria-hidden="true"></i>
-          </div>
-          <div class="service-name" data-es="Consultoría y sistemas digitales" data-en="Digital consulting & systems">Consultoría y sistemas digitales</div>
-          <p class="p-body" data-es="<strong>Diagnóstico, herramientas digitales y automatización de flujos</strong>. EVO entra con preguntas y sale con un sistema que el equipo puede operar solo." data-en="<strong>Diagnosis, digital tools, and workflow automation</strong>. EVO comes in with questions and leaves with a system the team can run on its own."><strong>Diagnóstico, herramientas digitales y automatización de flujos</strong>. EVO entra con preguntas y sale con un sistema que el equipo puede operar solo.</p>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- CÓMO TRABAJAMOS -->
-  <section class="process section-py" id="proceso">
-    <div class="wrap">
-      <div class="section-header">
-        <p class="label" data-es="Cómo trabajamos" data-en="How we work">Cómo trabajamos</p>
-        <h2 class="section-title" data-es="Principios<br>de trabajo." data-en="Working<br>principles.">Principios<br>de trabajo.</h2>
-      </div>
-      <div class="process-list">
-        <div class="process-item">
-          <div class="process-title-col">
-            <div class="process-num">01</div>
-            <div class="process-title" data-es="Diagnóstico primero." data-en="Diagnosis first.">Diagnóstico primero.</div>
-          </div>
-          <p class="p-body" data-es="Antes de proponer cualquier solución, EVO busca entender el problema real. Entra con preguntas, no con catálogos. El alcance lo define el negocio, no el proveedor." data-en="Before proposing any solution, EVO seeks to understand the real problem. It comes in with questions, not catalogs. Scope is defined by the business, not the vendor.">Antes de proponer cualquier solución, EVO busca entender el problema real. Entra con preguntas, no con catálogos. El alcance lo define el negocio, no el proveedor.</p>
-        </div>
-        <div class="process-item">
-          <div class="process-title-col">
-            <div class="process-num">02</div>
-            <div class="process-title" data-es="Trabajo real desde el primer día." data-en="Real work from day one.">Trabajo real desde el primer día.</div>
-          </div>
-          <p class="p-body" data-es="Sin grandes presentaciones ni fases de definición interminables. Los primeros entregables aparecen en la primera semana de colaboración. El cliente ve progreso desde el inicio." data-en="No big presentations, no endless definition phases. First deliverables appear in the first week. The client sees progress from day one.">Sin grandes presentaciones ni fases de definición interminables. Los primeros entregables aparecen en la primera semana de colaboración. El cliente ve progreso desde el inicio.</p>
-        </div>
-        <div class="process-item">
-          <div class="process-title-col">
-            <div class="process-num">03</div>
-            <div class="process-title" data-es="Sistemas, no dependencias." data-en="Systems, not dependencies.">Sistemas, no dependencias.</div>
-          </div>
-          <p class="p-body" data-es="El trabajo bien hecho termina cuando el cliente puede operar solo. EVO documenta, transfiere criterio y se asegura de que el equipo pueda seguir sin su intervención. No crea dependencias a propósito." data-en="Well-done work ends when the client can operate on their own. EVO documents, transfers judgment, and makes sure the team can continue without its involvement. It doesn't create dependencies on purpose.">El trabajo bien hecho termina cuando el cliente puede operar solo. EVO documenta, transfiere criterio y se asegura de que el equipo pueda seguir sin su intervención. No crea dependencias a propósito.</p>
-        </div>
-        <div class="process-item">
-          <div class="process-title-col">
-            <div class="process-num">04</div>
-            <div class="process-title" data-es="Remoto por diseño." data-en="Remote by design.">Remoto por diseño.</div>
-          </div>
-          <p class="p-body" data-es="EVO trabaja con negocios en todo el mundo. El proceso está diseñado para funcionar a cualquier distancia: documentación clara, comunicación asíncrona y entregables que no necesitan explicación adicional." data-en="EVO works with businesses worldwide. The process is designed to work at any distance: clear documentation, async communication, and deliverables that need no additional explanation.">EVO trabaja con negocios en todo el mundo. El proceso está diseñado para funcionar a cualquier distancia: documentación clara, comunicación asíncrona y entregables que no necesitan explicación adicional.</p>
-        </div>
+      <div class="svc-list">
+        {services.map((x, i) => (
+          <div><Mark name={`svc-${i + 1}`} /><T as="h3" class="system-name" es={x.name.es} en={x.name.en} /><T as="p" class="p-body" es={x.text.es} en={x.text.en} /></div>
+        ))}
       </div>
     </div>
   </section>
@@ -143,21 +86,21 @@ import Footer from '../components/Footer.astro';
       <div class="formats-grid">
         <div class="format-card">
           <div class="format-top">
-            <i class="ph ph-stethoscope format-icon" aria-hidden="true"></i>
+            <Mark name="fmt-1" />
             <div class="format-name" data-es="Diagnóstico EVO" data-en="EVO Diagnostic">Diagnóstico EVO</div>
           </div>
           <p class="p-body" data-es="Sesión de 90 minutos más informe con el <strong>estado actual de comunicación</strong> y recomendaciones priorizadas. Precio fijo, sin compromiso de continuidad." data-en="90-minute session plus a report on the <strong>current state of communications</strong> and prioritized recommendations. Fixed price, no commitment to continue.">Sesión de 90 minutos más informe con el <strong>estado actual de comunicación</strong> y recomendaciones priorizadas. Precio fijo, sin compromiso de continuidad.</p>
         </div>
         <div class="format-card">
           <div class="format-top">
-            <i class="ph ph-target format-icon" aria-hidden="true"></i>
+            <Mark name="fmt-2" />
             <div class="format-name" data-es="Proyecto puntual" data-en="Fixed-scope project">Proyecto puntual</div>
           </div>
           <p class="p-body" data-es="<strong>Entregable definido, precio fijo, plazo cerrado.</strong> Sin horas abiertas ni alcance que se expande. Para quienes tienen una necesidad concreta." data-en="<strong>Defined deliverable, fixed price, closed deadline.</strong> No open hours, no expanding scope. For those with a specific need."><strong>Entregable definido, precio fijo, plazo cerrado.</strong> Sin horas abiertas ni alcance que se expande. Para quienes tienen una necesidad concreta.</p>
         </div>
         <div class="format-card">
           <div class="format-top">
-            <i class="ph ph-calendar-check format-icon" aria-hidden="true"></i>
+            <Mark name="fmt-3" />
             <div class="format-name" data-es="Retainer mensual" data-en="Monthly retainer">Retainer mensual</div>
           </div>
           <p class="p-body" data-es="Horas dedicadas, <strong>prioridad de agenda y continuidad de criterio</strong>. Para negocios que necesitan soporte recurrente sin contratar un equipo interno." data-en="Dedicated hours, <strong>calendar priority, and continuity of judgment</strong>. For businesses that need recurring support without hiring an internal team.">Horas dedicadas, <strong>prioridad de agenda y continuidad de criterio</strong>. Para negocios que necesitan soporte recurrente sin contratar un equipo interno.</p>

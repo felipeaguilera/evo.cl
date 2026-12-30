@@ -1,0 +1,6 @@
+---
+// Texto bilingue: escribe el español y deja ambos idiomas para nav.js.
+interface Props { es: string; en: string; as?: any; class?: string }
+const { es, en, as: Tag = 'span', class: cls } = Astro.props;
+---
+<Tag class={cls} data-es={es} data-en={en} set:html={es} />

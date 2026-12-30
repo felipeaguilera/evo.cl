@@ -1,0 +1,9 @@
+---
+// Dibujo de /assets/marks/ en su version clara y oscura. Decorativo: nunca lleva texto.
+interface Props { name: string; class?: string }
+const { name, class: cls } = Astro.props;
+---
+<span class:list={['mark', cls]} aria-hidden="true">
+  <img class="mark-l" src={`/assets/marks/${name}-light.svg`} alt="" />
+  <img class="mark-d" src={`/assets/marks/${name}-dark.svg`} alt="" />
+</span>

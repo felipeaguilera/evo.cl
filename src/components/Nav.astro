@@ -5,17 +5,18 @@ interface Props {
   home?: boolean; // true solo en index.astro: logo y anchors quedan locales
 }
 const { home = false } = Astro.props;
-const base = home ? '' : 'https://evo.cl/';
+const base = home ? '' : '/';
 ---
 <nav>
   <div class="nav-inner">
-    <a href={home ? '#' : 'https://evo.cl'} class="nav-brand">
+    <a href={home ? '#' : '/'} class="nav-brand">
       <img src="/assets/EVO-logo.svg" alt="EVO" class="nav-mark">
       <span class="nav-name">Communication Lab</span>
     </a>
     <ul class="nav-links">
+      <li><a href={`${base}#sistemas`} data-es="Sistemas" data-en="Systems">Sistemas</a></li>
       <li><a href={`${base}#servicios`} data-es="Servicios" data-en="Services">Servicios</a></li>
-      <li><a href={`${base}#proceso`} data-es="Proceso" data-en="Process">Proceso</a></li>
+      <li><a href={`${base}#contacto`} data-es="Contacto" data-en="Contact">Contacto</a></li>
     </ul>
     <div class="nav-controls">
       <button class="nav-toggle" onclick="toggleLang()" id="lang-btn" aria-label="Switch language">EN</button>

@@ -20,7 +20,7 @@ html {
   --light: #F5F3EE;
   --bg: #FFFFFF;
   --text: #0E0E0E;
-  --text-2: #5A5A5A;
+  --text-2: #434343;
   --text-3: #696969;
   --border: #E5E2DC;
   --nav-bg: rgba(255, 255, 255, 0.96);
@@ -32,7 +32,7 @@ html {
   --light: #1E1C19;
   --bg: #141210;
   --text: #F0EDE6;
-  --text-2: #9A9590;
+  --text-2: #BDB8B0;
   --text-3: #888480;
   --border: rgba(255, 255, 255, 0.12);
   --nav-bg: rgba(20, 18, 16, 0.97);
@@ -50,7 +50,7 @@ html {
 
 body {
   font-family: 'Krub', sans-serif;
-  font-weight: 400;
+  font-weight: 500;
   font-size: 1rem;
   line-height: 1.7;
   color: var(--text);
@@ -90,8 +90,8 @@ body {
 
 .p-body {
   font-family: 'Krub', sans-serif;
-  font-weight: 400;
-  font-size: 0.9rem;
+  font-weight: 500;
+  font-size: 0.9375rem;
   color: var(--text-2);
   line-height: 1.8;
   margin-bottom: 0.75rem;
@@ -103,7 +103,7 @@ body {
 }
 
 strong {
-  font-weight: 600;
+  font-weight: 700;
   color: var(--text);
 }
 

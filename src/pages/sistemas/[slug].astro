@@ -1,0 +1,77 @@
+---
+import Base from '../../layouts/Base.astro';
+import Nav from '../../components/Nav.astro';
+import Footer from '../../components/Footer.astro';
+import T from '../../components/T.astro';
+import Mark from '../../components/Mark.astro';
+import { systems } from '../../data/systems';
+import '../../styles/systems.css';
+
+export function getStaticPaths() {
+  return systems.map((system, i) => ({
+    params: { slug: system.slug },
+    props: { system, next: systems[(i + 1) % systems.length] },
+  }));
+}
+const { system: s, next } = Astro.props;
+const wa = 'https://wa.me/56982393697?text=' + encodeURIComponent(`Hola Felipe, te escribo desde evo.cl por: ${s.name.es}`);
+---
+<Base title={`${s.name.es} · EVO Communication Lab`} description={s.lead.es}>
+  <Nav />
+  <main>
+    <section class="sys-hero">
+      <div class="wrap">
+        <a class="sys-back" href="/#sistemas"><i class="ph ph-arrow-left" aria-hidden="true"></i><T es="Todos los sistemas" en="All systems" /></a>
+        <div class="sys-open">
+          <div>
+            <T as="p" class="label" es={s.name.es} en={s.name.en} />
+            <T as="h1" class="sys-h1" es={s.title.es} en={s.title.en} />
+            <T as="p" class="sys-lead" es={s.lead.es} en={s.lead.en} />
+          </div>
+          <Mark name={s.slug} />
+        </div>
+        <dl class="sys-io">
+          {s.io.map((x) => <div><T as="dt" es={x.label.es} en={x.label.en} /><T as="dd" es={x.text.es} en={x.text.en} /></div>)}
+        </dl>
+      </div>
+    </section>
+    <section class="section-py">
+      <div class="wrap sys-two">
+        <T as="h2" class="sys-h2" es="Para qué sirve" en="What it is for" />
+        <div class="sys-text">{s.text.map((x) => <T as="p" es={x.es} en={x.en} />)}</div>
+      </div>
+    </section>
+    <section class="sys-steps section-py">
+      <div class="wrap">
+        <T as="h2" class="sys-h2" es="Cómo funciona" en="How it works" />
+        <ol>
+          {s.steps.map((x, i) => (
+            <li><Mark name={`dial-${i + 1}`} /><T as="h3" es={x.title.es} en={x.title.en} /><T as="p" class="p-body" es={x.text.es} en={x.text.en} /></li>
+          ))}
+        </ol>
+      </div>
+    </section>
+    <section class="section-py">
+      <div class="wrap sys-two">
+        <T as="h2" class="sys-h2" es="Qué incluye" en="What is included" />
+        <div>
+          <ul class="sys-list">{s.includes.map((x) => <T as="li" es={x.es} en={x.en} />)}</ul>
+          <p class="p-body sys-fit"><T as="strong" es="Para quién:" en="Who it is for:" />{' '}<T es={s.fit.es} en={s.fit.en} /></p>
+        </div>
+      </div>
+    </section>
+    <section class="sys-next"><div class="wrap">
+      <a href={`/sistemas/${next.slug}/`}><span><T as="span" class="label" es="Siguiente sistema" en="Next system" /><br /><T class="sys-h2" es={next.name.es} en={next.name.en} /></span><i class="ph ph-arrow-right" aria-hidden="true"></i></a>
+    </div></section>
+    <section class="sys-cta section-py">
+      <div class="wrap">
+        <T as="h2" class="contact-h2" es="Conversemos<br>tu caso." en="Let’s talk about<br>your case." />
+        <div class="sys-cta-actions">
+          <a href={wa} class="btn btn-primary" target="_blank" rel="noopener"><i class="ph ph-whatsapp-logo" aria-hidden="true"></i> WhatsApp</a>
+          <a href="/#contacto" class="btn btn-outline-white"><T es="Escribir un mensaje" en="Send a message" /></a>
+        </div>
+      </div>
+    </section>
+  </main>
+  <Footer />
+</Base>

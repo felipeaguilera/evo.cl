@@ -153,6 +153,10 @@
       text-transform: uppercase;
       color: var(--text);
     }
+    /* Solo el logo donde el nombre no cabe: movil, y tablet con los cuatro links */
+    @media (max-width: 539px), (min-width: 768px) and (max-width: 899px) {
+      .nav-name { display: none; }
+    }
     .nav-links { display: none; gap: 24px; list-style: none; }
     .nav-links a {
       font-family: 'Inter', sans-serif;
@@ -877,8 +881,9 @@
       <button class="nav-toggle" onclick="toggleTheme()" id="theme-btn" aria-label="Cambiar modo">
         <i class="ph ph-moon" id="theme-icon"></i>
       </button>
-      <a href="#contacto" class="nav-cta">
-        Escribir <i class="ph ph-paper-plane-tilt" aria-hidden="true"></i>
+      <a href="https://wa.me/56982393697?text=Hola%20Felipe%2C%20te%20escribo%20desde%20evo.cl" class="nav-cta" target="_blank" rel="noopener">
+        <i class="ph ph-whatsapp-logo" aria-hidden="true"></i>
+        <span>WhatsApp</span>
       </a>
     </div>
   </div>
@@ -1263,20 +1268,6 @@
 </script>
 
 <script>
-  /* ── DARK MODE ── */
-  (function() {
-    const html = document.documentElement;
-    const btn = document.getElementById('theme-btn');
-    const icon = document.getElementById('theme-icon');
-    function applyTheme(t) {
-      html.setAttribute('data-theme', t);
-      if (icon) icon.className = t === 'dark' ? 'ph ph-sun' : 'ph ph-moon';
-    }
-    if (btn) btn.addEventListener('click', () => {
-      applyTheme(html.getAttribute('data-theme') === 'dark' ? 'light' : 'dark');
-    });
-  })();
-
   /* ── BRAND KIT EMBED ── */
   function toggleEmbed(btn, frameId) {
     const frame = document.getElementById(frameId);

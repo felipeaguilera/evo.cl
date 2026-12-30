@@ -181,6 +181,13 @@ nav {
   color: var(--text);
 }
 
+/* En movil queda solo el logo: con el nombre, los controles se salen de la pantalla */
+@media (max-width: 539px) {
+  .nav-name {
+    display: none;
+  }
+}
+
 .nav-links {
   display: none;
   gap: 24px;
